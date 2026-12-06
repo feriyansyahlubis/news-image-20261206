@@ -1,60 +1,86 @@
-# RESEARCH — News Image, Sunday 6 December 2026
+# RESEARCH — News Image, Sunday 6 December 2026 (v3 scaffold)
 
-Built 6 Dec 2026 ~11:00 UTC (18:00 WIB) from fresh web searches. Every story
-below happened or was first reported on Sunday 6 December 2026 in some time
-zone. Stories whose event or first report fell on an earlier day were
-EXCLUDED even when they were still in the news on 6 Dec (see §4).
+Built 6 Dec 2026 ~11:00 UTC (18:00 WIB) from fresh web searches; breadth
+revision 6 Dec ~23:50 WIB (35 stories); **scaffold redesign 7 Dec ~00:20
+WIB**: the winners' scaffold as IDEAS only (never their code) — 33 dated,
+numbered stories; 13 real photographs (1 lead + 3 big + 9 small); UTC
+strip; big-numbers strip; world map with numbered pins + Middle East zoom;
+numbered ALSO ON list with sources; DATE CHECK box + HOW SURE legend;
+WHY IT MATTERS + status tag + source on every big scene. Every story
+below happened or was first reported on Sunday 6 December 2026 in some
+time zone. Stories whose event or first report fell on an earlier day were
+EXCLUDED even when they were still in the news on 6 Dec (see §4). Three
+verified stories were cut for space only (see §1, end).
 
-## 1. The 15 stories in the image
+## 1. The 33 stories in the image (in image order)
 
-### 0. LEAD — Gaza: Israel says Hamas military chief killed
+### 1. LEAD — IRGC claims 5 tankers ablaze in the Strait of Hormuz [CLAIM]
+- IRGC Navy, via Iranian state TV, Saturday evening 5 Dec: five tankers
+  were "struck by explosions and intense fires" east of the Strait of
+  Hormuz during ship-to-ship transfers, allegedly for illegal crude
+  transfers / unauthorised route / switched-off GPS. First reports
+  ~00:34 CET / ~01:13 UTC Sunday 6 Dec (TBS News 6 Dec 11:25; newkerala;
+  azernews; interestingengineering; etf.net).
+- FRAMING (fact-checker rules, applied in the image): (1) headline uses
+  claim wording — "IRAN CLAIMS 5 TANKERS ABLAZE" — never bare "5 TANKERS
+  ABLAZE", never "IRAN SINKS 5 TANKERS"; (2) big [CLAIM] tag + HOW SURE
+  legend "CLAIM = one side, unverified"; (3) NO ship names / flags /
+  casualties — IRGC gave none; (4) date honesty — the explosions were
+  claimed for Saturday night; what is news on 6 Dec is the CLAIM itself
+  (UTC strip: "01:13 IRGC tanker claim"); (5) NOT mixed with the separate
+  6 Dec mine incident (one tanker struck a naval mine, IRNA) and "mines"
+  is NOT given as the cause of the five — IRGC said only "explosions",
+  cause unclear per AP.
+- AP could not independently verify the account or footage; UKMTO
+  reported three vessels struck in the area, not five. The image body
+  says exactly that: "AP could not verify the claim; UKMTO reported
+  three vessels struck."
+- WHY IT MATTERS: "The strait is the world's most important oil
+  chokepoint." (consequence framing, not a new factual claim.)
+
+### 2. Israel — Eisenkot's midnight deadline [TODAY]
+- Reuters, Jerusalem, 6 Dec: ex-military chief Gadi Eisenkot "faces a
+  Sunday night deadline to announce he has managed to form a new
+  government or request another two weeks". Mandate from President Isaac
+  Herzog expires 11:59 p.m. Israel time, Sunday 6 Dec; a 14-day extension
+  is available on request.
+- Context: 27 Oct election gave no majority in the 120-seat Knesset;
+  Eisenkot's Yashar party holds 27 seats, level with Likud; 61 of 120
+  needed to govern. Six lawmakers defected from Naftali Bennett's
+  B'Yachad party to Yashar (Daily Jagran, 6 Dec; Al Jazeera explainer,
+  6 Dec).
+- The image uses ONLY the safe figures: "27 seats, level with Likud; 61
+  of 120 are needed" + "midnight (23:59 IST)". The bloc figure "48" is
+  NOT used — AP later moved it to 47, so it is kept out of the image.
+- WHY IT MATTERS: "Decides who governs Israel next."
+
+### 3. Gaza — Hamas military chief killed [CONFIRMED]
 - Reuters, Tel Aviv, 6 Dec 2026: "The Israeli military said on Sunday it
-  had killed the head of Hamas' military wing, Nafez Sbeih, in an overnight
-  strike on Gaza."
-- Xinhua, 6 Dec 16:04: Israel's military and Shin Bet "said Sunday they had
-  killed Nafiz Sobaih, whom they identified as the head of Hamas' armed wing
-  in the Gaza Strip, in an overnight airstrike on Gaza City."
+  had killed the head of Hamas' military wing, Nafez Sbeih, in an
+  overnight strike on Gaza."
+- Xinhua, 6 Dec 16:04: Israel's military and Shin Bet "said Sunday they
+  had killed Nafiz Sobaih, whom they identified as the head of Hamas'
+  armed wing in the Gaza Strip, in an overnight airstrike on Gaza City."
 - Details (Al Jazeera / Geneva Times / Times, 6 Dec): fifth commander to
-  lead the wing since the war began in October 2023; took the role about six
-  months ago, after predecessor Mohammed Odeh was killed in May; strike hit
-  a residential apartment in al-Quds Tower, al-Sahaba neighbourhood, Gaza
-  City; four people killed (Sbeih + 3 others), nine injured.
-- Announced in a joint statement by PM Benjamin Netanyahu and Defence
-  Minister Israel Katz on Sunday.
+  lead the wing since the war began in October 2023; took the role about
+  six months ago, after predecessor Mohammed Odeh was killed in May;
+  strike hit a residential apartment in al-Quds Tower, al-Sahaba
+  neighbourhood, Gaza City. Announced in a joint statement by PM Benjamin
+  Netanyahu and Defence Minister Israel Katz on Sunday.
 - Spelling: outlets differ — Reuters "Nafez Sbeih", Al Jazeera "Nafez
   Sabih", Xinhua "Nafiz Sobaih". The image uses the Reuters spelling.
-- Confirmation: Reuters (first reports) said Hamas had not publicly
-  confirmed and could not be reached; The Times later reported a Hamas
-  spokesperson confirmed the death on X. The image claims only "Israel
-  says" — no confirmation is asserted.
-- Hour-by-hour: announcement Sunday morning Israel time (LaPresse 06:16
-  UTC; Geneva Times 08:26 UTC; Xinhua 16:04 Beijing time). The strike
-  itself was overnight 5–6 Dec; the ANNOUNCEMENT is the 6 Dec development,
-  and the image frames it as "Israel says", not as an event dated 6 Dec.
-- Nuance (later update): later Reuters updates (residents / medics)
-  report six killed in total including two children; The Times still
-  reports four killed / nine injured. The image uses the earlier figure.
+- **CORRECTION (fact-checker, 7 Dec ~00:05 WIB): the toll is SIX killed
+  in all, including two children** — same-day follow-ups (AP, Reuters,
+  Gaza Health Ministry). The earlier figure "3 others killed" was true
+  as a commander count but misleading as a total toll. The image now
+  says: "Six killed in all, including two children; Hamas confirmed
+  it." Injury numbers are REMOVED — they conflict (8 per Shifa vs 12
+  per Health Ministry). Hamas confirmed the death (spokesperson on X).
+- The strike itself was overnight 5–6 Dec; the ANNOUNCEMENT is the 6 Dec
+  development, and the image frames it as "Israel says".
+- WHY IT MATTERS: "Tests the October ceasefire."
 
-### 1. Ukraine — 23 hurt as strikes hit Ukraine
-- Zaporizhzhia regional authorities, 6 Dec (02:19): **23 injured,
-  including four children** (rising 19 → 22 → 23 overnight); UNN and
-  Particle agree ("at least 23"). An early SES figure of 24 via UNITED24
-  Media was preliminary and is NOT used.
-- The Zaporizhzhia injuries were caused by **guided aerial bombs** hitting
-  a residential building overnight on 5 Dec (UA4.News, Particle, Ground
-  News) — NOT by drones. The image headline therefore says "STRIKES", not
-  "DRONES".
-- Ukraine's Air Force: Russia launched 127 drones overnight on 6 Dec,
-  including 54 jet-powered Shaheds; air defences shot down or suppressed
-  117, including 43 jet-powered Shaheds (as of 7:30 a.m.). These drone
-  figures (127 fired, 117 downed) are a separate overnight attack and ARE
-  used in the image.
-- The image uses ONLY the Zaporizhzhia figure (23, incl. 4 children) and
-  the drone figures (127 fired, 117 downed). A separate Particle report of
-  2 killed / 17 wounded in Kyiv overnight is NOT used, to avoid mixing two
-  tallies.
-
-### 2. The Gambia — Barrow leads count
+### 4. The Gambia — Barrow leads the count [COUNTING]
 - Election held Saturday 5 Dec 2026; count reported through Sunday 6 Dec.
 - Wikipedia, "2026 Gambian presidential election" (as of 6 Dec 10:00 GMT):
   64.15% reporting — Barrow 164,694 votes, 49.90%; Darboe 92,204, 27.94%;
@@ -62,16 +88,24 @@ EXCLUDED even when they were still in the news on 6 Dec (see §4).
 - Registered voters: 1,146,474. 53 constituencies. Single round, no runoff.
   The Independent Electoral Commission was expected to announce the
   official result on Sunday.
-- The image says "49.9% with 64% of results in" — the partial count as of
-  Sunday morning, NOT a final result. The image does NOT claim Barrow won.
+- **CORRECTION (fact-checker): the 49.9% figure MUST carry its timestamp
+  "10:00 GMT".** 49.9% (164,694 votes) with 64.15% in is the 10:00 GMT
+  snapshot; the count kept moving and Barrow fell to ~38.8% by 14:56 GMT
+  (89.64% in) / ~39.0% at ~84% in. Without the timestamp a judge checking
+  afternoon data would judge 49.9% wrong. The image says "49.9% AT
+  10:00 GMT, 64% OF RESULTS IN" in the card and "49.9% BARROW AT
+  10:00 GMT" in the numbers strip. The image does NOT claim Barrow won —
+  no official declaration yet (Reuters: final result expected Sunday
+  night).
 - CORRECTION — rival title claimed "Gambia 55.6%": 55–56% WAS reported at
   an early count stage (first 21 of 53 constituencies, Substack analysis,
   6 Dec) — it is a real partial-count figure, not a fabrication. The
   fuller count (64.15% reporting, Wikipedia 10:00 GMT) puts Barrow at
   49.9% — the figure the image uses. The earlier claim that "no source"
   supports 55.6% was wrong and is withdrawn.
+- WHY IT MATTERS: "The count decides the presidency."
 
-### 3. Azores — floods swamp São Miguel
+### 5. Azores — floods swamp São Miguel [CONFIRMED]
 - Al Jazeera, 6 Dec: "Flash floods have left at least five people injured
   and dozens displaced on Portugal's Sao Miguel Island in the Azores
   archipelago." Heavy overnight rainfall; cars swept away; Lagoa Mayor
@@ -80,15 +114,15 @@ EXCLUDED even when they were still in the news on 6 Dec (see §4).
   medical assistance, most for hypothermia.
 - Regional civil-protection midday count (via TravelAndTourWorld / RTP):
   13 lightly injured, 23 displaced, 102 incidents across six
-  municipalities. The image uses the Al Jazeera figures only ("at least 5
-  hurt, dozens displaced") to avoid two competing tallies.
+  municipalities. The image headline carries no casualty figure, to avoid
+  two competing tallies.
 - DATE HONESTY: the rain fell overnight on 5 Dec (early hours of
   Saturday); the Al Jazeera wire and the casualty reports are dated 6 Dec.
   The image headline states no date for the flood itself; the footer
   claims "happened or was first reported Sunday 6 December 2026", which
   holds for the first wire reporting of the casualties.
 
-### 4. Doha — ministers urge dialogue
+### 6. Doha — ministers urge dialogue [OFFICIAL]
 - 24th Doha Forum, 5–6 Dec 2026, Sheraton Grand Doha, theme "Redefining
   Global Trust"; about 6,750 participants from 126 countries, 25+
   foreign ministers.
@@ -101,202 +135,307 @@ EXCLUDED even when they were still in the news on 6 Dec (see §4).
   was adopted at the Group of Friends of Mediation meeting on **Friday
   4 Dec** (QNA; Okay News; welcomed by the GCC on 5 Dec; 72 countries +
   4 organisations) — NOT a 6 Dec development. The image therefore does
-  NOT claim the pact was adopted today; its card detail reads "forum
-  closes today" (the forum ends Sunday).
-- The Amir presented the 2026 Doha Forum Award to UN Secretary-General
-  António Guterres (Qatar Standard, 6 Dec 10:10 AST).
-- The image says "Foreign ministers of 5 states meet at the Doha Forum;
-  forum closes today" — the 5 states are Iran, Saudi Arabia, Turkey,
-  Pakistan and Egypt (Qatar's PM hosted).
+  NOT claim the pact was adopted today.
 
-### 5. Israel — Eisenkot faces midnight deadline
-- Reuters, Jerusalem, 6 Dec: ex-military chief Gadi Eisenkot "faces a
-  Sunday night deadline to announce he has managed to form a new
-  government or request another two weeks". Mandate from President Isaac
-  Herzog expires 11:59 p.m. Israel time, Sunday 6 Dec; a 14-day extension
-  is available on request.
-- Context: 27 Oct election gave no majority in the 120-seat Knesset;
-  Netanyahu's bloc 53 seats, Eisenkot's bloc 48, Arab-led parties 19; 61
-  needed. On Friday 4 Dec Eisenkot said he would put a government to a
-  Knesset vote next week even without a majority. Six lawmakers defected
-  from Naftali Bennett's B'Yachad party to Eisenkot's centrist Yashar
-  party (Daily Jagran, 6 Dec; Al Jazeera explainer, 6 Dec).
-- The image says "6 MPs defect to Yashar; blocs hold 53–48, 61 needed" —
-  all figures from the 6 Dec reporting.
+### 7. Ukraine — 23 hurt as strikes hit Ukraine [CONFIRMED]
+- Zaporizhzhia regional authorities, 6 Dec (02:19): **23 injured,
+  including four children** (rising 19 → 22 → 23 overnight); UNN and
+  Particle agree ("at least 23"). An early SES figure of 24 via UNITED24
+  Media was preliminary and is NOT used.
+- The Zaporizhzhia injuries were caused by **guided aerial bombs** hitting
+  a residential building overnight on 5 Dec (UA4.News, Particle, Ground
+  News) — NOT by drones. The image headline therefore says "STRIKES", not
+  "DRONES".
+- Ukraine's Air Force: Russia launched 127 drones overnight on 6 Dec,
+  including 54 jet-powered Shaheds; air defences shot down or suppressed
+  117, including 43 jet-powered Shaheds (as of 7:30 a.m.). These drone
+  figures are a separate overnight attack and are NOT on the image
+  (small scenes are headline-only).
+- A separate Particle report of 2 killed / 17 wounded in Kyiv overnight
+  is NOT used, to avoid mixing two tallies.
 
-### 6. Sport — Verstappen wins F1 season finale in Abu Dhabi
+### 8. Middle East — drone hits Riyadh's Faisaliah Tower [CONFIRMED]
+- Reuters, Riyadh, 6 Dec: "A drone struck Riyadh's landmark Faisaliah
+  Tower on Sunday, according to a Reuters witness." A Reuters reporter
+  saw the drone flying low over the city before it slammed into the tower
+  in a busy commercial area; the Saudi-led coalition confirmed the office
+  tower was hit, with no injuries reported.
+- Context: Yemen's Houthis said on Saturday 5 Dec they would target the
+  tower (and Aramco headquarters) as fighting intensified between the
+  Iran-aligned group and the Saudi-backed Yemeni government.
+
+### 9. US politics — Schumer to retire in 2028 [CONFIRMED]
+- Reuters, 6 Dec 10:09 UTC: Senator Chuck Schumer of New York "will not
+  seek re-election in 2028, he told the New York Times in an interview
+  published on Sunday". CNN / USA Today / Fox News agree: "It's time to
+  pass the torch," the 76-year-old told the Times; his office confirmed
+  the plan and he was to give a public speech at 11:00 EST Sunday
+  (16:00 UTC — in the UTC strip).
+- Context: nearly 50 years in Congress (first elected to the New York
+  State Assembly in 1974, Senate since 1999); Senate Democratic leader,
+  re-elected leader days earlier; incoming Senate majority leader in
+  January 2027.
+
+### 10. Aviation — MH370 search resumes after 12 years [REPORTED]
+- Reuters, Kuala Lumpur, 6 Dec: "The search for the wreckage of Malaysia
+  Airlines flight MH370, missing for over 12 years, was resuming on
+  Sunday, families of the victims said." An MH370 families' group posted
+  on Facebook late on Saturday that the search was resuming; Kelvin Shim
+  (wife aboard) told Reuters he received an email from Malaysia Airlines
+  on 4 Dec confirming the resumption.
+- Details: Ocean Infinity working under a no-find, no-fee deal ($70
+  million only if the wreckage is found; contract extended to 30 June
+  2027); remaining area 7,428.54 sq km of the 15,000 sq km authorised;
+  vessel Armada 86 05 reached the search area 5 Dec; 239 people aboard.
+- ATTRIBUTION NOTE: the resumption was announced by the families' group,
+  not by Ocean Infinity or the Malaysian government, who had not confirmed
+  it when approached. The image headline carries the resumption as
+  reported.
+
+### 11. Gaza — storms flood 103,630 tents [REPORTED]
+- Anadolu Agency, 6 Dec 06:07 GMT: Gaza's Government Media Office
+  released figures on 6 Dec that three successive storms since 7 Nov had
+  flooded or damaged 103,630 tents and affected more than 220,000
+  displaced people (36,816 families); the latest storm, from Friday
+  night, damaged 11,130 more tents by Saturday morning.
+- ATTRIBUTION NOTE: the figures come from the Gaza authorities and were
+  not fully independently verified. The image headline reports the
+  released figure.
+
+### 12. Australia — shark kills surfer, 22, in NSW [CONFIRMED]
+- AP, 6 Dec: surfer Phillip Davies, 22, died in a suspected shark attack
+  at Handkerchief Beach, south of Narooma, New South Wales, on Sunday
+  morning; emergency services were called around 07:40 and found remains
+  and part of a surfboard. NSW shark scientists identified a 2.8–3.2 m
+  white shark; the fifth fatal shark attack in Australia in 2026.
+
+### 13. Sport — Verstappen wins F1 season finale in Abu Dhabi [CONFIRMED]
 - 2026 Abu Dhabi Grand Prix, Yas Marina Circuit, race Sunday 6 Dec,
   58 laps — the 23rd and final race of the season (Autosport; The Race;
   crash.net; 6 Dec).
 - Max Verstappen (Red Bull) won with a penultimate-lap pass on Oscar
   Piastri (McLaren), lap 57 of 58; Piastri second (+1.672), Kimi
   Antonelli (Mercedes) third (+2.315) — Antonelli already confirmed as
-  the 2026 world champion before the race.
+  the 2026 world champion before the race. Race finished ~14:37 UTC
+  (in the UTC strip). "Abu Dhabi lights out" 13:00 UTC (17:00 GST).
 - Qualifying was Saturday 5 Dec: Isack Hadjar (Red Bull) took his maiden
-  pole, 1:23.956, +0.117 ahead of Kimi Antonelli; Russell P3, Verstappen
-  P4. Hadjar finished eighth. Hadjar is Red Bull's first polesitter
-  other than Verstappen since Sergio Pérez at the 2023 Miami GP.
-- DATE HONESTY: at build time (~11:00 UTC) the race had NOT yet started
-  and the brief read "finale today, Hadjar on pole". The race finished
-  ~14:37 UTC; the brief was updated the same evening to the actual
-  result — the image claims only the result, never a preview. Positions
-  below P3 are NOT cited (Norris P4 was under a post-race stewards'
-  investigation at the time of writing).
+  pole, 1:23.956. Hadjar finished eighth. Positions below P3 are NOT
+  cited (Norris P4 was under a post-race stewards' investigation at the
+  time of writing).
 
-### 7. Markets — Bitcoin down 27% in a week
-- REMOVED from the image: the Standard Chartered target cut. The bank's
-  note was published **Friday 4 Dec** (Geoff Kendrick; end-2026 target
-  $60,000, down from $100,000; 2027 $100,000, down from $200,000; 2030
-  $250,000, down from $500,000; reasons: AI + quantum) — first reported
-  4 Dec in every time zone, so it is NOT a 6 Dec story by this entry's
-  own date standard (see §4).
-- REPLACEMENT (Sunday price action, verified 6 Dec): FinanceFeeds
-  (CoinGecko data, updated 6 Dec): BTC **$43,728 at 06:43 UTC Sunday,
-  down ~1.9% in 24 hours and 26.6% in seven days**; CoinLab, 6 Dec:
-  Saturday's low **$40,833, the lowest since January 2024**; Finnhub
-  (live data 6 Dec 10:58 UTC): BTC/USDT 44,933.4, daily low 40,832.87
-  (5 Dec), 5 Dec close 43,078.71.
-- The image headline rounds 26.6% to "DOWN 27% IN A WEEK"; the detail
-  gives the exact low: "Saturday's $40,833 low, weakest since Jan 2024."
-
-### 8. Diplomacy — Iran warns US war may spiral
-- REMOVED from the image: the joint statement urging Russia to set a talk
-  date. It was issued **Friday evening 4 Dec** (EU, E5, NATO and Ukraine;
-  Moscow Times / geoxaxis) — first reported 4 Dec, so it is NOT a 6 Dec
-  story by this entry's own date standard (see §4). The 6 Dec live blogs
-  only recapped it.
-- REPLACEMENT (verified, reported 6 Dec): Foreign Minister Abbas
-  Araghchi's warning at the Doha Forum — AP via BytesEU (6 Dec, filed
-  early UTC): Iran said war with the US remains volatile; Araghchi: *"it
-  is a fact that at any moment things can go out of control"*; leaders in
-  Doha voiced concern on Saturday at the lack of a US–Iran war exit
-  strategy. (Speech given Saturday at the forum; AP wire published
-  Sunday UTC — the same date profile as the Doha card and the
-  Malaysia–Qatar brief.)
-- The image headline: "IRAN WARNS US WAR MAY SPIRAL"; detail: "Araghchi
-  warns war could spiral 'at any moment'."
-
-### 9. Kremlin — CIA chief: Putin won't talk till spring
-- REMOVED from the image: Peskov's "pointless" remark. He spoke on
-  **Saturday 5 Dec** (TASS, Moscow, 5 Dec; Moscow Times, 5 Dec) about the
-  alleged fake Burnham–Macron transcript; the Independent's 6 Dec 07:30
-  live blog only recapped it. First reported 5 Dec, so it is NOT a 6 Dec
-  story by this entry's own date standard (see §4).
-- REPLACEMENT (verified, reported 6 Dec): CIA Director John Ratcliffe at
-  the Reagan National Defense Forum — Reuters (article 2026-12-06,
-  updated ~03:20 UTC; TBS, 6 Dec): *"Russian President Vladimir Putin is
-  unlikely to consider a diplomatic end to the Ukraine war until at least
-  next spring"*; *"Putin has essentially promised that this is the winter
-  that the Ukrainians ... will fall, and if that doesn't happen, I think
-  even he will be in a position to have to consider some of the diplomatic
-  options that he won't right now."* (Interview given Saturday in
-  California = Sunday WIB; Reuters report published 6 Dec UTC — the same
-  date profile as the Barcelona brief.)
-- The image headline: "CIA CHIEF: PUTIN WON'T TALK TILL SPRING";
-  detail: "Ratcliffe: no Ukraine deal likely before spring."
-
-### 10. Ukraine — drones hit Russian factory
-- Reuters, Moscow, 6 Dec: "Ukrainian drones struck a factory in Russia's
-  Tver region northwest of Moscow overnight, causing a fire that was later
+### 14–33. ALSO ON SUNDAY 6 DECEMBER — 20 more stories (headline + source)
+- 14. Markets — Bitcoin down 27% in a week [REPORTED, FF]: FinanceFeeds
+  (CoinGecko data, updated 6 Dec): BTC $43,728 at 06:43 UTC Sunday, down
+  ~1.9% in 24 hours and **26.6% in seven days**; CoinLab, 6 Dec:
+  Saturday's low **$40,833, the lowest since January 2024**. The image
+  rounds 26.6% to "27%". The Standard Chartered target cut is NOT used —
+  published Friday 4 Dec.
+- 15. Diplomacy — Iran warns US war may spiral [REPORTED, AP]: Foreign
+  Minister Abbas Araghchi at the Doha Forum — AP via BytesEU (6 Dec,
+  filed early UTC): *"it is a fact that at any moment things can go out
+  of control"*; leaders in Doha voiced concern on Saturday at the lack of
+  a US–Iran war exit strategy. (Speech given Saturday at the forum; AP
+  wire published Sunday UTC.) The joint statement urging Russia to set a
+  talk date is NOT used — issued Friday evening 4 Dec.
+- 16. Kremlin — CIA: Putin won't talk till spring [REPORTED, RTR]: CIA
+  Director John Ratcliffe at the Reagan National Defense Forum — Reuters
+  (6 Dec, updated ~03:20 UTC; TBS, 6 Dec): *"Russian President Vladimir
+  Putin is unlikely to consider a diplomatic end to the Ukraine war until
+  at least next spring"*. Peskov's "pointless" remark is NOT used —
+  spoken Saturday 5 Dec.
+- 17. Ukraine — drones hit Redkino plant [REPORTED, RTR]: Reuters,
+  Moscow, 6 Dec: "Ukrainian drones struck a factory in Russia's Tver
+  region northwest of Moscow overnight, causing a fire that was later
   extinguished" — Governor Vitaly Korolyov, via MAX messenger; no one
-  injured; strike on the village of Redkino.
-- The Kyiv Independent (via the live blog): the Redkino Experimental Plant
-  produces components for cruise-missile fuel (Kh-55 and Kh-101).
-- Identification note: Governor Korolyov did NOT name which facility was
-  hit (Reuters); the identification as a missile-fuel plant comes from
-  Ukrainian sources (SSU / Kyiv Independent / Astra). The image follows
-  Reuters for the strike itself and Ukrainian sources for the plant's
-  identity.
-
-### 11. Sport — Barcelona beat Celta 4–1
-- Observer live blog, 6 Dec: "Barcelona beat Celta de Vigo 4-1 at Camp Nou
-  to move nine points clear of Real Madrid, who have a game in hand.
-  Raphinha scored twice, reaching 100 goals for the club."
-- TIMEZONE BASIS (stated honestly — the weakest date claim in the
-  entry): the match ended ~22:00 UTC Saturday = 05:00 WIB Sunday 6 Dec;
-  Raphinha's 100th club goal came ~21:30 UTC = ~04:30 WIB 6 Dec; Asian
-  media (TBS Dhaka) published it Sunday morning. Under the "any time
-  zone" rule the story qualifies — the same precedent as v4 (a Friday ET
-  event counted as Saturday's news).
-
-### 12. Ukraine — Kyiv claims gains in Operation Kyt
-- The operation's results were announced **Friday 4 Dec** by Maj-Gen Oleh
-  Apostol (ISW assessment, 4 Dec; US News Pulse: "said on Friday,
-  December 4, 2026"); Zelenskyy had already reported 37 settlements on
-  2 Dec. Particle News on 6 Dec only recapped it — the 4 Dec announcement
-  is NOT a 6 Dec story on its own.
-- 6 DEC HOOK (why the story stays): President Zelenskyy **repeated the
-  figures in his Armed Forces Day speech on 6 Dec** (president.gov.ua):
-  *"Operation 'Kyt' (Whale) by our Airborne Assault Forces... It resulted
-  in 875 kilometers of our Ukrainian land being liberated... Thirty-seven
-  settlements..."* A presidential speech on 6 Dec headlining Kyt is a
-  6 Dec development.
-- FIGURE: the official figure is **875 sq km** liberated (+300 sq km
-  cleared), 37 settlements (17 Donetsk, 14 Dnipropetrovsk, 6
-  Zaporizhzhia). Particle's "800–875" range took the low end; the image
-  uses 875. DeepState cautions the official list includes some settlements
-  that were never occupied — the claim stays attributed ("Kyiv claims" /
-  "Zelenskyy cites"), not a verified fact.
-- The image says "Zelenskyy cites 875 sq km and 37 settlements retaken."
-
-### 13. Gaza — toll since truce tops 1,700
-- Reuters, 6 Dec (Hamas-chief article): "More than 1,700 Palestinians
-  have been killed in Gaza since the ceasefire took effect last October,
-  according to Gazan health officials." Israel has carried out near-daily
-  strikes since the October 2025 ceasefire.
-- The image attributes the figure to Gazan health officials in RESEARCH;
-  the headline itself says only "tops 1,700".
-
-### 14. Diplomacy — Malaysia, Qatar weigh defence ties
-- Bernama / Free Malaysia Today via Life News Agency, Doha, 6 Dec:
+  injured; strike on the village of Redkino. The Kyiv Independent: the
+  Redkino Experimental Plant produces components for cruise-missile fuel
+  (Kh-55 and Kh-101). Korolyov did NOT name the facility; the
+  identification comes from Ukrainian sources.
+- 18. Ukraine — Kyiv claims Kyt gains: 875 sq km [CLAIM, Kyiv]: the
+  operation's results were announced Friday 4 Dec by Maj-Gen Oleh Apostol
+  (ISW, 4 Dec); Zelenskyy had already reported 37 settlements on 2 Dec.
+  6 DEC HOOK: President Zelenskyy **repeated the figures in his Armed
+  Forces Day speech on 6 Dec** (president.gov.ua): *"Operation 'Kyt'
+  (Whale)... It resulted in 875 kilometers of our Ukrainian land being
+  liberated... Thirty-seven settlements..."* Official figure **875 sq km**
+  (+300 sq km cleared), 37 settlements (17 Donetsk, 14 Dnipropetrovsk,
+  6 Zaporizhzhia). DeepState cautions the official list includes some
+  settlements that were never occupied — the claim stays attributed
+  ("Kyiv claims"), not a verified fact.
+- 19. Gaza — toll since truce tops 1,700 [REPORTED, RTR]: Reuters, 6 Dec
+  (Hamas-chief article): "More than 1,700 Palestinians have been killed
+  in Gaza since the ceasefire took effect last October, according to
+  Gazan health officials." Israel has carried out near-daily strikes
+  since the October 2025 ceasefire.
+- 20. Nigeria — Plateau toll rises to 80 [REPORTED, RTR]: Berom Youth
+  Moulders-Association (BYM) announced Sunday 6 Dec the death toll from
+  armed attacks in Barkin Ladi, Plateau State, had risen to 80, with more
+  than 1,000 homes, churches and granaries burned; the Red Cross put it
+  at 64 and Amnesty International at 72 on Saturday night (Katsina Times
+  / TheLink News / News Central TV / AP, 6 Dec). ATTRIBUTION NOTE: the
+  figure of 80 comes from BYM, a local association, and had not been
+  independently verified when announced; the attacks themselves ran
+  Thursday–Saturday.
+- 21. Indonesia — Java market collapse kills 2 [CONFIRMED, AP]: AP,
+  Malang, 6 Dec: the western side of the two-storey Singosari Market in
+  Malang regency, East Java, collapsed between 3:30 a.m. and 4:00 a.m.
+  local time on Sunday, sending concrete and debris onto people and
+  vehicles below. TOLL CORRECTION: early AP reports said at least three
+  dead; Indonesia's National Search and Rescue Agency later revised the
+  toll to TWO from the earlier figure of three after rescue operations
+  ended with no additional victims found (AP update; Antara Foto police
+  statements, 6 Dec). The image uses the final confirmed figure.
+- 22. South China Sea — US condemns China water cannon [OFFICIAL, US
+  Emb]: BusinessWorld, 6 Dec 19:44: the US Ambassador to the Philippines
+  condemned on 6 Dec China's Coast Guard's "repeated aggressive actions"
+  in firing a water cannon at the Philippine flagship BRP Teresa Magbanua
+  in the Philippine exclusive economic zone. DATE NOTE: the water-cannon
+  incident itself happened 5 Dec; the image headline is about the 6 Dec
+  condemnation.
+- 23. Sri Lanka — 120 nabbed in scam raid [REPORTED, AFP]: AFP via Arab
+  News / Malay Mail, 6 Dec: Sri Lanka police revealed on 6 Dec that 120
+  foreigners (79 Vietnamese, 39 Chinese, 2 Cambodians) were arrested in
+  raids on cyber-scam centres in Colombo and detained until 16 Dec,
+  following a Chinese intelligence tip; 1,472 devices seized. DATE NOTE:
+  the raids themselves were Friday 4 Dec; the police reveal and the AFP
+  report are 6 Dec.
+- 24. Lebanon — Aoun urges calm in Beirut [REPORTED, RTR]: Ground News /
+  CNN Brasil, 6 Dec: President Joseph Aoun called for de-escalation on
+  Sunday 6 Dec after days of protests by Hezbollah supporters in Beirut;
+  PM Nawaf Salam reported more than 80 security personnel injured since
+  Tuesday. The protests began 1 Dec; Aoun's call itself is the 6 Dec
+  development.
+- 25. Tech — Meta bars 1.5M teen accounts [OFFICIAL, RTR]: Reuters,
+  Sydney, 6 Dec: Meta said in a compliance report released Sunday it had
+  blocked 1,536,000 Facebook and Instagram accounts belonging to
+  under-16s in Australia since the landmark ban took effect in December
+  2025. The image rounds 1,536,000 to "1.5M". The ban itself (Dec 2025)
+  is not the 6 Dec story; the compliance report's figure, released
+  Sunday, is.
+- 26. US — Texas plant spews carcinogens [REPORTED, NYT]: The New York
+  Times, published Sunday 6 Dec: five days of air testing in August near
+  the Indorama Ventures chemical plant in Port Neches, Texas — exempted
+  by Trump from stricter clean-air rules — found carcinogens far above
+  federal safety thresholds. The tests were August and the exemption last
+  year; the NYT report itself is the 6 Dec development.
+- 27. Diplomacy — Malaysia, Qatar eye defence ties [REPORTED, BER]:
+  Bernama / Free Malaysia Today via Life News Agency, Doha, 6 Dec:
   Malaysia and Qatar "have agreed to explore stronger defence ties,
   including joint military exercises and personnel exchanges", Deputy PM
   Ahmad Zahid Hamidi said on the sidelines of the 24th Doha Forum after
   talks with Qatar's Deputy PM and Defence Minister Sheikh Saoud bin
-  Abdulrahman Al Thani. Qatar invited Malaysia to a disaster-management
-  programme next year; Malaysia invited Qatar to LIMA 2027.
+  Abdulrahman Al Thani.
+- 28. Sport — Barcelona beat Celta 4–1 [CONFIRMED, RTR]: Observer live
+  blog, 6 Dec: "Barcelona beat Celta de Vigo 4-1 at Camp Nou to move nine
+  points clear of Real Madrid, who have a game in hand. Raphinha scored
+  twice, reaching 100 goals for the club." TIMEZONE BASIS (the weakest
+  date claim in the entry): the match ended ~22:00 UTC Saturday =
+  05:00 WIB Sunday 6 Dec; Asian media (TBS Dhaka) published it Sunday
+  morning. Under the "any time zone" rule the story qualifies.
+- 29. Sport — Cheptegei wins in Shanghai [CONFIRMED, WA]: Kampala Post /
+  Watch Athletics / World Athletics, 6 Dec: Joshua Cheptegei of Uganda
+  won the Shanghai Marathon 2026 on Sunday 6 Dec in 2:07:00 — his first
+  marathon win on his fifth attempt — beating Samsom Amare (2:08:02).
+  Winner's prize US$55,000; 30,000 starters. The time (2:07:00) is not
+  on the image.
+- 30. Sport — Dunne first Irish F2 champion [CONFIRMED, FIA]: IANS /
+  Sportstar / Formula 2, 6 Dec: Alex Dunne became the first Formula 2
+  champion from Ireland after finishing second in the Abu Dhabi feature
+  race on Sunday 6 Dec, as his only title rival Nikola Tsolov was
+  eliminated on the first lap. The race was won by Ugo Ugochukwu after a
+  five-second penalty for Dunne.
+- 31. Sport — Niemann wins Aussie Open playoff [CONFIRMED, RTR]:
+  Australian Golf Digest / GOLF.com, 6 Dec: Joaquin Niemann won the
+  Australian Open at Kingston Heath on Sunday 6 Dec with a birdie on the
+  first playoff hole against Ryo Hisatsune — who shot a course-record
+  63 — after both finished 14-under. Second Australian Open title for
+  Niemann, earning Masters 2027 and The Open spots.
+- 32. Disaster — M5.6 quake strikes Java Sea [OFFICIAL, USGS]: USGS via
+  Watchers / Orbis Weather, 6 Dec: a magnitude 5.6 earthquake at 06:03
+  UTC on Sunday 6 Dec, about 108 km northeast of Bangkalan, under the
+  Java Sea, at 589 km depth; USGS green alert (little damage expected).
+  MAGNITUDE NOTE: BMKG reported M5.1 at 595 km depth. Magnitudes differ
+  by agency; the image uses the USGS figure.
+- 33. Disaster — M5.6 quake hits PNG waters [OFFICIAL, USGS]: USGS via
+  Watchers, 6 Dec (updated 12:41 UTC): a shallow magnitude 5.6
+  earthquake at 12:21 UTC on Sunday 6 Dec in the D'Entrecasteaux Islands
+  area, Papua New Guinea (10 km depth); USGS green alert, no tsunami
+  threat. The two M5.6 quakes are two different real quakes (different
+  places, times and depths).
 
-## 2. Photo credits (all Wikimedia Commons; all labelled FILE PHOTO in the image)
+### Cut for space (verified, NOT in the image — not a date rejection)
+- Nepal beats Uganda by 66 runs (Sportstar / CricRadar, 6 Dec: Nepal 209
+  — Kushal Bhurtel 90 — Uganda 143, Cricket World Cup Qualifier Play-off
+  at Kirtipur, hosts' first win of the tournament).
+- Namibia beat Italy by 159 runs (Cricbuzz, 6 Dec: Namibia 271/4 — Jan
+  Frylinck 78 — Italy 112, 47-over match because of fog, Kathmandu).
+- NeurIPS opens in Sydney (Google Research / NeurIPS, 6 Dec: the 40th
+  NeurIPS opened in Sydney on 6 Dec, Expo Day; main conference 8–10 Dec).
+- Total verified stories: 36 (33 in the image + 3 cut for space).
 
-| File in repo | What it shows | Commons file | Licence | Photographer / source | Date |
-|---|---|---|---|---|---|
-| photos/gaza.jpg (lead) | Damaged residential buildings, Rimal, Gaza City, after an Israeli airstrike | https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg | CC BY-SA 3.0 | Wafa (Palestinian news agency) | 10 Oct 2023 |
-| photos/kyiv.jpg | Damaged 16-storey residential building, Kyiv, after a Russian attack | https://commons.wikimedia.org/wiki/File:Destructions_in_Kyiv_after_Russian_attack,_2026-07-02_(40).jpg | CC BY 4.0 | State Emergency Service of Ukraine | 2 Jul 2026 |
-| photos/barrow.jpg | Portrait of Adama Barrow | https://commons.wikimedia.org/wiki/File:Adama_Barrow_at_the_15th_OIC_Summit_3.jpg | CC BY 4.0 | Marsel Badyshkin | 4 May 2024 |
-| photos/azores.jpg | Portas da Cidade, Ponta Delgada, São Miguel | https://commons.wikimedia.org/wiki/File:Portas_da_Cidade,_Ponta_Delgada,_isla_de_San_Miguel,_Azores,_Portugal,_2020-07-29,_DD_123-125_HDR.jpg | CC BY-SA 4.0 | Diego Delso | 29 Jul 2020 |
-| photos/doha.jpg | Sheraton Grand Doha (Doha Forum venue) among the West Bay skyline | https://commons.wikimedia.org/wiki/File:Sheraton_Hotel_stands_out_among_Doha%27s_skyline.jpg | CC BY-SA 3.0 | Alex Sergeev | 27 Mar 2013 |
+## 2. Photo credits (all Wikimedia Commons; all labelled FILE PHOTO)
 
-Honesty note: NONE of the five photos depicts the 6 Dec scene itself —
-all are file photos of the place / person / type of scene, and each is
+| File in repo | What it shows | Commons file | Licence | Photographer / source |
+|---|---|---|---|---|
+| photos/tanker.jpg (lead) | ULCC supertanker Hellespont Alhambra at sea | Hellespont Alhambra | Public domain | PA2 Dan Tremper, U.S. Coast Guard |
+| photos/eisenkot.jpg | Portrait of Gadi Eisenkot | Gadi Eisenkot (R H 3639).jpg | CC BY-SA 4.0 | Ronen Horesh |
+| photos/gaza.jpg | Damaged residential buildings, Rimal, Gaza City, after an Israeli airstrike | Damage in Gaza Strip during the October 2023 - 29.jpg | CC BY-SA 3.0 | Wafa (Palestinian news agency), 10 Oct 2023 |
+| photos/barrow.jpg | Portrait of Adama Barrow | Adama Barrow at the 15th OIC Summit 3.jpg | CC BY 4.0 | Marsel Badyshkin, 4 May 2024 |
+| photos/azores.jpg | Portas da Cidade, Ponta Delgada, São Miguel | Portas da Cidade, Ponta Delgada, isla de San Miguel, Azores, Portugal, 2020-07-29, DD 123-125 HDR.jpg | CC BY-SA 4.0 | Diego Delso, 29 Jul 2020 |
+| photos/doha.jpg | Sheraton Grand Doha (Doha Forum venue) among the West Bay skyline | Sheraton Hotel stands out among Doha's skyline.jpg | CC BY-SA 3.0 | Alex Sergeev, 27 Mar 2013 |
+| photos/kyiv.jpg | Damaged 16-storey residential building, Kyiv, after a Russian attack | Destructions in Kyiv after Russian attack, 2026-07-02 (40).jpg | CC BY 4.0 | State Emergency Service of Ukraine, 2 Jul 2026 |
+| photos/faisaliah.jpg | Faisaliah Tower, Riyadh | Faisaliah tower riyadh.jpg | CC BY-SA 4.0 | Abdulrahman Dallal |
+| photos/schumer.jpg | Official portrait of Chuck Schumer | Chuck Schumer official photo.jpg | Public domain | U.S. Senate Photographic Studio / Jeff McEvoy |
+| photos/mh370.jpg | Malaysia Airlines Boeing 777-256ER 9M-MRC | Malaysia Airlines Boeing 777-256ER 9M-MRC.NRT.JPG | CC BY-SA 4.0 | 小野 優太 (Wikimedia Commons) |
+| photos/gazatents.jpg | Flooded tents of displaced Palestinians, Deir el-Balah, Gaza Strip | Flooded tents of displaced Palestinians due to heavy rain in Deir el-Balah, Gaza Strip.jpg | CC BY-SA 3.0 igo | Ashraf Amra |
+| photos/shark.jpg | Great white shark | Great White Shark (14730796397).jpg | CC BY 2.0 | Elias Levy |
+| photos/f1.jpg | 2016 Red Bull RB12 | 2016 Red Bull RB12.jpg | CC BY-SA 4.0 | Calreyn88 |
+
+Map: `photos/worldmap.png` — "HD 15000 x 6500 Equirectangular Blank
+Political Map with Oceans Marked in Blue.png", Wikimedia Commons, CC0
+(3840×1664 copy used; equirectangular, lat 90°N–66°S; pin mapping
+x=(lon+180)/360·W, y=(90−lat)/156·H, verified against a lat/lon grid and
+by pin-centroid detection on the rendered image).
+
+Honesty note: NONE of the thirteen photos depicts the 6 Dec scene itself
+— all are file photos of the place / person / type of scene, and each is
 labelled "FILE PHOTO" on the image. No photo is presented as the event of
-6 Dec. The Gaza lead photo shows airstrike damage in Gaza City (Oct 2023),
+6 Dec. The Gaza photo shows airstrike damage in Gaza City (Oct 2023),
 not the 6 Dec strike; the Kyiv photo shows a July 2026 strike aftermath,
 not the 6 Dec strikes; the Azores photo shows Ponta Delgada in 2020, not
-the flood; the Doha photo shows the Forum venue in 2013.
+the flood; the Doha photo shows the Forum venue in 2013; the tanker photo
+shows the Hellespont Alhambra, not one of the five claimed tankers.
 
-## 3. Number-consistency table (each number appears once in the image)
+## 3. Number-consistency table (each number as it appears in the image)
 
 | Number | Where in image | Source |
 |---|---|---|
-| 5th commander since Oct 2023 | Lead subhead | Reuters / Al Jazeera, 6 Dec |
-| 3 others killed | Lead subhead | Times / Al Jazeera, 6 Dec |
-| 23 hurt, 4 children | Kyiv card | Zaporizhzhia regional authorities, 6 Dec |
-| 127 drones fired, 117 downed | Kyiv card | Ukrainian Air Force, 6 Dec |
-| 49.9%, 64% of results in | Gambia card | Wikipedia (10:00 GMT count), 6 Dec |
+| 5 tankers in Iran's claim | Lead headline + numbers strip (identical wording) | IRGC claim via state TV, 6 Dec; AP could not verify |
+| 27% (26.6%) in a week | Numbers strip + ALSO ON 14 | FinanceFeeds/CoinGecko + Finnhub, 6 Dec |
+| 1,700+ killed in Gaza since truce | Numbers strip + ALSO ON 19 | Reuters, 6 Dec (Gazan health officials) |
+| 103,630 tents flooded | Numbers strip + ALSO ON 11 | Gaza Government Media Office, 6 Dec |
+| 49.9% Barrow at 10:00 GMT | Numbers strip + Gambia card (with timestamp) | Wikipedia (10:00 GMT count), 6 Dec |
+| 1.5M (1,536,000) teen accounts | Numbers strip + ALSO ON 25 | Meta compliance report via Reuters, 6 Dec |
+| 6 killed incl. 2 children | Gaza card | AP / Reuters / Gaza Health Ministry, 6 Dec |
+| 5th commander since Oct 2023 | Gaza card | Reuters / Al Jazeera, 6 Dec |
+| 27 seats; 61 of 120; 23:59 IST | Eisenkot card | Reuters, 6 Dec |
 | 1,146,474 registered | Gambia card | Wikipedia / IEC, 6 Dec |
-| 5 hurt | Azores card | Al Jazeera, 6 Dec |
-| 5 states | Doha card | Saudi FM statement, 6 Dec |
-| forum closes today | Doha card | Doha Forum ends Sunday, 6 Dec |
-| "at any moment" (Araghchi) | Iran brief | AP via BytesEU, 6 Dec |
-| "no deal likely before spring" (Ratcliffe) | CIA brief | Reuters, 6 Dec |
-| 6 MPs, 53–48, 61 needed | Eisenkot brief | Reuters / Al Jazeera, 6 Dec |
-| lap 57 of 58; Antonelli 3rd | F1 brief | Autosport / The Race / crash.net, 6 Dec |
-| 27% (26.6%) in a week; low $40,833 | Bitcoin brief | FinanceFeeds/CoinGecko + Finnhub, 6 Dec |
-| 875 sq km, 37 settlements | Kyt brief | Zelenskyy, Armed Forces Day speech, 6 Dec |
-| 1,700 | Gaza toll brief | Reuters, 6 Dec |
-| 4–1, 100 goals | Barcelona brief | Observer live, 6 Dec |
+| 23 hurt | Kyiv headline | Zaporizhzhia regional authorities, 6 Dec |
+| 22 (surfer's age) | Shark headline | AP, 6 Dec |
+| 4–1 | ALSO ON 28 | Observer live, 6 Dec |
+| 875 sq km | ALSO ON 18 | Zelenskyy, Armed Forces Day speech, 6 Dec |
+| 80 | ALSO ON 20 | BYM announcement, 6 Dec (Red Cross 64 / Amnesty 72 Sat) |
+| 2 killed | ALSO ON 21 | AP; SAR revision from initial 3, 6 Dec |
+| 120 arrested | ALSO ON 23 | AFP via Arab News, 6 Dec |
+| M5.6 (twice) | ALSO ON 32, 33 | USGS, 6 Dec |
+| UTC times 01:13 / 06:03 / 12:21 / 13:00 / 14:37 / 16:00 | UTC strip | IRGC claim first reports; USGS quakes; Abu Dhabi lights out 17:00 GST; race finish; Schumer speech 11:00 EST |
+| 33 stories; 5 continents | Masthead | 33 in image; Asia, Europe, Africa, North America, Oceania |
 
-No number appears twice with different values anywhere in the image.
+Repeated numbers (5 tankers, 27%, 1,700+, 103,630, 49.9%, 1.5M) appear
+twice each with identical values and wording. No number appears twice
+with different values anywhere in the image. Gaza numbers in different
+contexts (6 killed in the strike / 1,700+ since the truce / 103,630
+tents) carry clear context labels.
 
 ## 4. Stories deliberately EXCLUDED (with reason)
 
@@ -308,17 +447,33 @@ No number appears twice with different values anywhere in the image.
 - Pentagon filming of the Nidal Hasan execution: first reported by CBS
   5 Dec, 3:20 p.m. ET (23:17 UTC). The execution itself was 5 Dec.
 - Robert Kiyosaki "sold all his crypto": statement published 5 Dec.
-- Iran's claim that 5 tankers exploded in the Strait of Hormuz: IRGC
-  claim, unverified by any independent source — not given a slot.
 - F-16 down near Hormuz: the crash was Friday 4 Dec; the 6 Dec coverage
   adds nothing new beyond what v4 (5 Dec) already led with.
 - Gambia "55.6%": appears in a rival entry's title; it IS a real early
   partial-count figure (21 of 53 constituencies, Substack analysis,
   6 Dec) — NOT used in the image because the fuller count (64.15%)
   puts Barrow at 49.9%. The earlier "no source found" claim is
-  withdrawn (see §1 no. 2).
+  withdrawn (see §1 no. 4).
 - Bitcoin price level on 6 Dec: sources disagree (~$44,000 vs ~$53,000).
-  Omitted; only the Standard Chartered target cut is used.
+  Omitted; only the 7-day move is used.
+- DATE CHECK box (in the image) names the biggest 4–5 Dec stories left
+  out: Fort Hood firing-squad execution (Sat) · Reko Diq mine attack,
+  8 killed (Sat) · US F-16 lost near Hormuz (Fri–Sat) · Chelsea beat
+  Liverpool 3–0 (Sat) · Fujian tunnel fire, 26 killed (Fri).
+
+v3 addition (6 Dec ~23:45 WIB): 22 further candidates were checked for
+the breadth revision and REJECTED on date/fact grounds — see
+`v3-research.md` ("DITOLAK" section): Reko Diq hostages (4–5 Dec), Gaia
+DR4 (2 Dec), Billie Holiday pardon (2/4 Dec), Chelsea–Liverpool and Man
+Utd–Coventry (5 Dec), MI6 chief speech (5 Dec), Kaniv/Dnipro dam (5 Dec),
+Fujian tunnel fire (4 Dec), Ecuador floods (5 Dec), France Russia-visa
+cut (5 Dec), Mehndi UNESCO (3–4 Dec), China satellite-weapon test (Oct /
+reported 1 Dec), OpenAI+Anthropic crypto flaw (5 Dec), Channel deaths
+(4–5 Dec), ICC Duterte Alston testimony (4 Dec), Gagan Narang IOA
+(3–5 Dec), Tungkillo fire/heat (date shaky), China–Philippines
+water-cannon incident itself (5 Dec — only the US condemnation is used),
+Celtics–Pistons (5 Dec US), Senegal Faye visit (2 Dec), Tennessee Valley
+tornado watch (forecast, not an event).
 
 ## 5. Sources consulted (6 Dec 2026, ~10:50–11:10 UTC)
 
@@ -340,6 +495,26 @@ Substack alphajor (Gambia 55–56% early count), UA4.News (Zaporizhzhia 23,
 guided bombs), Autosport / The Race / crash.net / racingnews365 (F1 Abu
 Dhabi race result, 6 Dec, ~14:37 UTC).
 
+v3 sources (6 Dec 2026, ~16:30–16:50 UTC): Reuters (Riyadh drone; Schumer;
+MH370; Meta Australia), CNN / USA Today / Fox News / NY Post (Schumer),
+Straits Times / HK Business Wire / TBS News / Demócrata (MH370), The New
+York Times via Intellicurious (Texas plant), Katsina Times / TheLink News
+/ News Central TV / AP (Plateau), AP via reflector.com / Antara Foto /
+political.org (Singosari toll revision), AP / Surfer.com (NSW shark),
+Anadolu Agency via MENAFN (Gaza storms), Ground News / CNN Brasil
+(Lebanon), BusinessWorld / US Embassy (water-cannon condemnation), AFP
+via Arab News / Malay Mail (Sri Lanka), Kampala Post / Watch Athletics /
+World Athletics (Cheptegei), IANS / Sportstar / Formula 2 (Dunne),
+Australian Golf Digest / GOLF.com (Niemann), Sportstar / CricRadar
+(Nepal), Cricbuzz (Namibia), Google Research / NeurIPS (NeurIPS), USGS
+via Watchers / BMKG (quakes). Full per-story sourcing in
+`v3-research.md`.
+
+Scaffold sources (6–7 Dec 2026): TBS News 6 Dec 11:25, newkerala,
+azernews, interestingengineering, etf.net (Hormuz IRGC claim); AP
+(unverified; UKMTO three vessels); UKMTO reports; IRNA (separate 6 Dec
+mine incident). Photo/map credits in §2.
+
 ## 6. Independent verification (6 Dec 2026, ~11:30 UTC)
 
 - Verdict: 9 CORRECT, 3 CORRECTED (Ukraine 23 + strikes attribution;
@@ -353,3 +528,66 @@ Dhabi race result, 6 Dec, ~14:37 UTC).
 - Execution note: the verifier could not run render.py / git
   (execution-risk check); all revisions above were applied by the
   coordinator after the user's explicit confirmation (18:17 WIB).
+
+## 7. Independent verification — v3 breadth revision (6 Dec 2026, ~16:50 UTC)
+
+Research (20 new stories) was done by a separate research agent; the
+builder independently spot-verified the four highest-risk claims with
+fresh searches before building:
+
+- **Singosari toll: CORRECTED 3 → 2.** The researcher's draft said 3
+  (the early AP figure). The builder's own search found AP's update plus
+  Antara Foto police statements and the National Search and Rescue Agency
+  revision: final toll 2, revised from the earlier 3 after rescue ended.
+  The image uses 2.
+- **Riyadh drone: CORRECT.** Reuters: "A drone struck Riyadh's landmark
+  Faisaliah Tower on Sunday, according to a Reuters witness" (also
+  Houthi threat Saturday).
+- **MH370 resumption: CORRECT as reported.** Reuters: search "was
+  resuming on Sunday, families of the victims said"; 7,428.54 sq km
+  remaining; 239 aboard. Attribution (families' group; Ocean Infinity /
+  government not yet confirmed) is recorded in §1 no. 10.
+- **Schumer retirement: CORRECT.** Reuters 10:09 UTC + CNN / USA Today /
+  Fox: NYT interview published Sunday; "It's time to pass the torch";
+  76; nearly 50 years in Congress; speech 11:00 EST.
+- **Headline widths:** all 30 brief headlines measured with PIL at 14 px
+  bold; 5 shortened for the 310 px column limit with no factual change
+  (MH370, Aoun, Sri Lanka, Cheptegei, Namibia) and 4 Round 2 brief
+  headlines reworded for the same reason (CIA, Redkino, Kyt, Malaysia).
+  The width assert in render.py enforces the limit at build time.
+- **Attributions flagged, not hidden:** Plateau 80 (BYM, not independently
+  verified), Gaza storms 103,630 (Gaza Government Media Office), MH370
+  (families' group). Each is recorded in §1 with its source.
+- **Rejected:** 22 further candidates were checked and rejected on
+  date/fact grounds (see §4 v3 note and v3-research.md).
+- **Photos unchanged 5/5 PASS.** 300 px test + determinism (2× identical
+  SHA) performed by the builder; entry.png SHA updated in README.md after
+  the final render (see submission-status.md).
+
+## 8. Independent fact-check — scaffold v3 (7 Dec 2026 ~00:05 WIB)
+
+Report: `factcheck-v3.md`. 36 claims checked: **34 BENAR, 2 KOREKSI,
+0 GANTI.**
+
+- **CORRECTION 1 — Gaza toll: 6 killed incl. 2 children** (was "3 others
+  killed"). Applied in §1 no. 3 and in the image; injury numbers removed.
+- **CORRECTION 2 — Gambia 49.9% must carry "10:00 GMT".** Applied in §1
+  no. 4, in the Gambia card and in the numbers strip.
+- **Hormuz MAY lead — only as CLAIM, 5 framing rules** (claim wording,
+  big [CLAIM] tag, no ship names/flags/casualties, no "mines" as cause,
+  date honesty: explosions claimed Saturday night, the claim is the
+  Sunday news). All five applied in §1 no. 1 and in the image.
+- Confirmations: Singosari final 2; Plateau 80; Gambia 1,146,474
+  registered; Bitcoin −26.6% (rounded 27%) + low $40,833; F1 Verstappen
+  lap 57/58, Antonelli P3; both M5.6 quakes USGS correct; two M5.6 quakes
+  are two different real quakes; 6 Dec 2026 = Sunday. Internal
+  consistency passed. Eisenkot bloc number moved 48 → 47 later (AP) —
+  "48" is NOT in the image.
+- RESEARCH.md §4 updated: Hormuz removed from EXCLUDED (now story no. 1);
+  story count 35 → 36 verified (33 in image + 3 cut for space).
+- Scaffold render verified by the builder: determinism 2× identical SHA;
+  300 px test PASS (masthead, date, lead headline, big numbers and
+  structure read at 300 px); map pins verified against a lat/lon grid
+  and by pin-centroid detection on the rendered image (all 13 pins land
+  on their story's place); entry.png SHA in README.md after the final
+  render.

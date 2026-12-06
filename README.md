@@ -1,47 +1,74 @@
-# Sunday 6 December 2026: Israel says Hamas military chief killed, Eisenkot deadline, Gambia count — 15 dated stories
+# Sunday 6 December 2026: Iran claims 5 tankers ablaze, Eisenkot deadline, Gambia count — 33 dated stories
 
 [![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![rank](https://make.fun/badge/news-image-20261206/feriyansyahlubis/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/feriyansyahlubis/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 One image summing up the world's news of **Sunday, 6 December 2026** — a
-300px-first photo front page: one full-width lead photo, four large photo
-stories, and ten briefs. No text smaller than 13 px on the 1024 px canvas.
-All five photos are real photographs from Wikimedia Commons (CC BY /
-CC BY-SA), labelled FILE PHOTO where they illustrate rather than depict the
-day's scene; full credits are in `RESEARCH.md`.
+300px-first photo broadsheet: 33 dated, numbered stories; 13 real
+photographs (1 lead + 3 big + 9 small), all from Wikimedia Commons and
+labelled FILE PHOTO; a UTC strip; a big-numbers strip; a world map with
+numbered pins and a Middle East zoom; a numbered ALSO ON list with
+sources; a DATE CHECK box and a HOW SURE legend. Every big scene carries
+WHY IT MATTERS, a status tag (TODAY / OFFICIAL / CONFIRMED / REPORTED /
+CLAIM / COUNTING) and its source. The Hormuz tanker story leads as the
+IRGC's CLAIM — unverified, no ship names, flags or casualties. Full
+research, sources and photo credits are in `RESEARCH.md`.
 
-## The 15 stories
+## The 33 stories
 
-1. **LEAD — Gaza:** Israel says Hamas military chief Nafez Sbeih killed in an overnight Gaza City strike (5th commander since October 2023)
-2. **Ukraine:** 23 hurt as Russian strikes hit Ukraine — 127 drones fired, 117 downed
-3. **The Gambia:** Barrow leads the count, 49.9% with 64% of results in
-4. **Azores:** floods swamp São Miguel — at least 5 hurt, dozens displaced
-5. **Doha:** ministers of 5 states urge dialogue at the Doha Forum
-6. Eisenkot faces a midnight deadline to form an Israeli government
-7. Verstappen wins the F1 season finale in Abu Dhabi — passes Piastri on lap 57; Antonelli third
-8. Bitcoin down 27% in a week; Saturday's low $40,833, weakest since January 2024
-9. Iran warns the US war may spiral — Araghchi at the Doha Forum
-10. CIA chief: Putin won't talk till spring — Ratcliffe at the Reagan Forum
-11. Ukrainian drones hit the Redkino missile-fuel plant in Russia
-12. Barcelona beat Celta 4–1; Raphinha reaches 100 club goals
-13. Kyiv claims gains in Operation Kyt — Zelenskyy cites 875 sq km, 37 settlements
-14. Gaza toll since the truce tops 1,700
-15. Malaysia and Qatar weigh defence ties
+1. **LEAD — Hormuz:** IRGC claims 5 tankers ablaze east of the Strait of Hormuz [CLAIM]
+2. **Israel:** Eisenkot's midnight deadline to form a government — 27 seats, 61 of 120 needed
+3. **Gaza:** Hamas military chief Nafez Sbeih killed — six killed in all, including two children (5th commander since Oct 2023)
+4. **The Gambia:** Barrow leads the count, 49.9% at 10:00 GMT, 64% of results in
+5. **Azores:** floods swamp São Miguel
+6. **Doha:** ministers urge dialogue at the Doha Forum
+7. **Ukraine:** 23 hurt as strikes hit Ukraine
+8. Drone hits Riyadh's Faisaliah Tower
+9. Schumer to retire in 2028
+10. MH370 search resumes after 12 years
+11. Gaza storms flood 103,630 tents
+12. Shark kills surfer, 22, in NSW
+13. Verstappen wins the F1 season finale in Abu Dhabi
+14. Bitcoin down 27% in a week
+15. Iran warns the US war may spiral — Araghchi at the Doha Forum
+16. CIA: Putin won't talk till spring — Ratcliffe at the Reagan Forum
+17. Ukrainian drones hit the Redkino plant in Russia
+18. Kyiv claims Kyt gains: 875 sq km
+19. Gaza toll since the truce tops 1,700
+20. Plateau toll rises to 80 in Nigeria
+21. Java market collapse kills 2 (Singosari, Malang)
+22. US condemns China's water cannon against the Philippines
+23. Sri Lanka nabs 120 in a scam raid
+24. Aoun urges calm in Beirut
+25. Meta bars 1.5M teen accounts in Australia
+26. Texas plant spews carcinogens (New York Times report)
+27. Malaysia and Qatar eye defence ties
+28. Barcelona beat Celta 4–1
+29. Cheptegei wins in Shanghai
+30. Dunne, first Irish F2 champion
+31. Niemann wins the Aussie Open playoff
+32. M5.6 quake strikes the Java Sea
+33. M5.6 quake hits PNG waters
+
+Cut for space only (verified, not in the image): Nepal beats Uganda by 66
+runs; Namibia beat Italy by 159 runs; NeurIPS opens in Sydney.
 
 ## Entry image
 
-- `entry.png` — 1024×1024, JPEG bytes, 323,350 bytes
-- SHA-256: `ec1d952917dd7d8c1f37e3534911561090e54c04372097f62d1f23132f364a67`
+- `entry.png` — 1024×1024, JPEG, 357,748 bytes
+- SHA-256: `fd7e378d35cacb41ae082f833eeb0f374d3384656e523b8d2ef64f668afdb22c`
 - Rendered deterministically by `render.py` (PIL); `main.ts` (Node 22,
   stdlib only) copies it to `$MAKEFUN_OUTPUT_DIR/entry.png` (default
-  `/output`). Two runs of each produce identical bytes.
+  `/output`). Two runs of each produce identical bytes. 300px test: the
+  masthead, date, lead headline, big numbers and structure read at
+  300 px.
 
 ## Files
 
 - `main.ts` — copy-only entrypoint
 - `render.py` — renders `entry.png` from `photos/` + text
 - `entry.png` — the entry image
-- `photos/` — the five Commons photographs
+- `photos/` — the thirteen Commons photographs + the world map
 - `RESEARCH.md` — per-story research, sources, photo credits, and the number-consistency table
 - `LICENSE` — MIT
