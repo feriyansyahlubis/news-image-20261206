@@ -19,7 +19,7 @@ day's scene; full credits are in `RESEARCH.md`.
 4. **Azores:** floods swamp São Miguel — at least 5 hurt, dozens displaced
 5. **Doha:** ministers of 5 states urge dialogue at the Doha Forum
 6. Eisenkot faces a midnight deadline to form an Israeli government
-7. F1 season finale today in Abu Dhabi — Hadjar on maiden pole
+7. Verstappen wins the F1 season finale in Abu Dhabi — passes Piastri on lap 57; Antonelli third
 8. Bitcoin down 27% in a week; Saturday's low $40,833, weakest since January 2024
 9. Iran warns the US war may spiral — Araghchi at the Doha Forum
 10. CIA chief: Putin won't talk till spring — Ratcliffe at the Reagan Forum
@@ -31,8 +31,8 @@ day's scene; full credits are in `RESEARCH.md`.
 
 ## Entry image
 
-- `entry.png` — 1024×1024, JPEG bytes, 324,456 bytes
-- SHA-256: `484ffe685d66944cc1f38a13e8d0521e2bfadd1dbbe92b1aa512f832cc63fc61`
+- `entry.png` — 1024×1024, JPEG bytes, 323,350 bytes
+- SHA-256: `ec1d952917dd7d8c1f37e3534911561090e54c04372097f62d1f23132f364a67`
 - Rendered deterministically by `render.py` (PIL); `main.ts` (Node 22,
   stdlib only) copies it to `$MAKEFUN_OUTPUT_DIR/entry.png` (default
   `/output`). Two runs of each produce identical bytes.

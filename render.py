@@ -138,8 +138,8 @@ def main():
     briefs = [
         ("EISENKOT FACES MIDNIGHT DEADLINE",
          "6 MPs defect to Yashar; blocs hold 53–48, 61 needed."),
-        ("F1 SEASON FINALE TODAY IN ABU DHABI",
-         "Hadjar on maiden pole, 1:23.956; 58 laps from 5 p.m. local."),
+        ("VERSTAPPEN WINS ABU DHABI FINALE",
+         "Passes Piastri on lap 57 of 58; Antonelli third."),
         ("BITCOIN DOWN 27% IN A WEEK",
          "Saturday's $40,833 low, weakest since Jan 2024."),
         ("IRAN WARNS US WAR MAY SPIRAL",

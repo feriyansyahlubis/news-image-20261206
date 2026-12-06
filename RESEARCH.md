@@ -124,17 +124,24 @@ EXCLUDED even when they were still in the news on 6 Dec (see §4).
 - The image says "6 MPs defect to Yashar; blocs hold 53–48, 61 needed" —
   all figures from the 6 Dec reporting.
 
-### 6. Sport — F1 season finale today in Abu Dhabi
+### 6. Sport — Verstappen wins F1 season finale in Abu Dhabi
 - 2026 Abu Dhabi Grand Prix, Yas Marina Circuit, race Sunday 6 Dec,
-  17:00 local time (13:00 UTC / 20:00 WIB), 58 laps, 306.183 km — the
-  23rd and final race of the season (Wikipedia; F1 timetable).
+  58 laps — the 23rd and final race of the season (Autosport; The Race;
+  crash.net; 6 Dec).
+- Max Verstappen (Red Bull) won with a penultimate-lap pass on Oscar
+  Piastri (McLaren), lap 57 of 58; Piastri second (+1.672), Kimi
+  Antonelli (Mercedes) third (+2.315) — Antonelli already confirmed as
+  the 2026 world champion before the race.
 - Qualifying was Saturday 5 Dec: Isack Hadjar (Red Bull) took his maiden
   pole, 1:23.956, +0.117 ahead of Kimi Antonelli; Russell P3, Verstappen
-  P4. Hadjar is Red Bull's first polesitter other than Verstappen since
-  Sergio Pérez at the 2023 Miami GP.
-- DATE HONESTY: at build time (~11:00 UTC) the race had NOT yet started.
-  The image claims only that the finale is TODAY and that Hadjar starts
-  on pole — no result is claimed.
+  P4. Hadjar finished eighth. Hadjar is Red Bull's first polesitter
+  other than Verstappen since Sergio Pérez at the 2023 Miami GP.
+- DATE HONESTY: at build time (~11:00 UTC) the race had NOT yet started
+  and the brief read "finale today, Hadjar on pole". The race finished
+  ~14:37 UTC; the brief was updated the same evening to the actual
+  result — the image claims only the result, never a preview. Positions
+  below P3 are NOT cited (Norris P4 was under a post-race stewards'
+  investigation at the time of writing).
 
 ### 7. Markets — Bitcoin down 27% in a week
 - REMOVED from the image: the Standard Chartered target cut. The bank's
@@ -283,7 +290,7 @@ the flood; the Doha photo shows the Forum venue in 2013.
 | "at any moment" (Araghchi) | Iran brief | AP via BytesEU, 6 Dec |
 | "no deal likely before spring" (Ratcliffe) | CIA brief | Reuters, 6 Dec |
 | 6 MPs, 53–48, 61 needed | Eisenkot brief | Reuters / Al Jazeera, 6 Dec |
-| 1:23.956, 58 laps, 5 p.m. | F1 brief | Wikipedia / F1, 6 Dec |
+| lap 57 of 58; Antonelli 3rd | F1 brief | Autosport / The Race / crash.net, 6 Dec |
 | 27% (26.6%) in a week; low $40,833 | Bitcoin brief | FinanceFeeds/CoinGecko + Finnhub, 6 Dec |
 | 875 sq km, 37 settlements | Kyt brief | Zelenskyy, Armed Forces Day speech, 6 Dec |
 | 1,700 | Gaza toll brief | Reuters, 6 Dec |
@@ -330,7 +337,8 @@ FinanceFeeds / CoinGecko + Finnhub (Bitcoin Sunday price, 6 Dec),
 president.gov.ua (Zelenskyy Armed Forces Day speech, 6 Dec), ISW (Kyt
 results, 4 Dec), QNA / Okay News (Doha Declaration adopted 4 Dec),
 Substack alphajor (Gambia 55–56% early count), UA4.News (Zaporizhzhia 23,
-guided bombs).
+guided bombs), Autosport / The Race / crash.net / racingnews365 (F1 Abu
+Dhabi race result, 6 Dec, ~14:37 UTC).
 
 ## 6. Independent verification (6 Dec 2026, ~11:30 UTC)
 
