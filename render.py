@@ -1,29 +1,37 @@
 #!/usr/bin/env python3
-"""Render the Sunday 6 December 2026 broadsheet (1024x1024) — v3 scaffold.
+"""Render the Sunday 6 December 2026 broadsheet (1024x1024) — v4 (Round 4).
 
 Own design, built from the winners' scaffold as IDEAS only (never their
-code): 33 dated, numbered stories; 13 real photographs (1 lead + 3 big +
-9 small), all correctly matched to their story and place; UTC strip;
-big-numbers strip; world map with numbered pins + Middle East zoom;
-numbered ALSO ON list with sources; DATE CHECK box + HOW SURE legend;
-WHY IT MATTERS + status tag + source on every big scene.
+code): 33 dated, numbered stories; 12 real photographs (3 big + 9 small)
+plus 1 drawn lead illustration; UTC strip; big-numbers strip; world map
+with numbered pins + Middle East zoom; numbered ALSO ON list with
+sources; DATE CHECK box + HOW SURE legend; WHY IT MATTERS + status tag +
+source on every big scene. Six continents (South America added in R4:
+Ecuador landslide + Brazil court replace the two lowest-value sport
+stories, scored with the Galtung & Ruge news-values rubric).
 
 Facts: every story happened or was first reported on Sunday 6 December
 2026 in some time zone (see RESEARCH.md). The Hormuz tanker story is
 the IRGC's CLAIM, labelled [CLAIM] — unverified, no ship names, flags
 or casualties (IRGC gave none); the explosions were claimed for Saturday
-night, the claim itself is the Sunday news. All photographs are real
-images from Wikimedia Commons (FILE PHOTO = illustrative, not the day's
-scene). No text smaller than 10 px; what must read at 300 px is the
-masthead, the lead headline, the big numbers and the structure.
+night, the claim itself is the Sunday news. The lead visual is a drawn
+ILLUSTRATION of the claimed incident (no clean, freely licensed colour
+photo of a burning tanker exists on Wikimedia Commons — the 2019 Gulf
+of Oman photos are watermarked, the rest are B&W or show no fire), drawn
+from code in this file and labelled ILLUSTRATION, never presented as a
+photograph. All other photographs are real images from Wikimedia Commons
+(FILE PHOTO = illustrative, not the day's scene). No text smaller than
+10 px; what must read at 300 px is the masthead, the lead headline, the
+big numbers and the structure.
 
-Deterministic: fixed fonts, fixed JPEG quality, no timestamps.
+Deterministic: fixed fonts, fixed JPEG quality, no timestamps, no
+randomness (the illustration is drawn from fixed coordinates).
 Map: equirectangular blank political map (CC0, Wikimedia Commons);
 pins use lon -> x = (lon+180)/360*W, lat -> y = (90-lat)/156*H
 (lat 90N..66S, verified against a lat/lon grid).
 """
 import os
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PHOTOS = os.path.join(HERE, "photos")
@@ -113,11 +121,190 @@ def file_photo(d, x, y, size=9):
     d.text((x + 4, y + 3), label, font=fnt, fill=(255, 255, 255))
 
 
+def pic_label(d, x, y, text, size=9):
+    """Black label box (FILE PHOTO / ILLUSTRATION)."""
+    fnt = font(SANS_B, size)
+    tw = int(d.textlength(text, font=fnt))
+    d.rectangle([x, y, x + tw + 8, y + size + 7], fill=(0, 0, 0))
+    d.text((x + 4, y + 3), text, font=fnt, fill=(255, 255, 255))
+
+
+def _flame(layer, cx, base_y, w, h):
+    """One flame tongue: layered orange/yellow teardrops, leaning right."""
+    d = ImageDraw.Draw(layer)
+    # outer (orange), mid (amber), inner (yellow) — same shape, shrinking
+    for (ww, hh, col) in ((w, h, (255, 110, 0, 235)),
+                          (w * 0.68, h * 0.72, (255, 165, 0, 235)),
+                          (w * 0.4, h * 0.45, (255, 225, 90, 235))):
+        pts = [(cx - ww, base_y),
+               (cx - ww * 0.72, base_y - hh * 0.5),
+               (cx - ww * 0.18, base_y - hh * 0.78),
+               (cx + ww * 0.12, base_y - hh),
+               (cx + ww * 0.28, base_y - hh * 0.72),
+               (cx + ww * 0.62, base_y - hh * 0.45),
+               (cx + ww, base_y)]
+        d.polygon(pts, fill=col)
+
+
+def make_lead_illustration():
+    """Drawn lead scene (600x224): a modern oil tanker ablaze at sea.
+
+    No clean, freely licensed colour photo of a burning tanker exists on
+    Wikimedia Commons (checked 7 Dec 2026): the June 2019 Gulf of Oman
+    photos are watermarked 'Tasnim News', the rest are B&W, show no fire,
+    or show an intact ship. So the lead is a labelled ILLUSTRATION of
+    the claimed incident, drawn from fixed coordinates — never presented
+    as a photograph. Deterministic: no randomness anywhere.
+    """
+    W2, H2 = 600, 224
+    img = Image.new("RGB", (W2, H2))
+    d = ImageDraw.Draw(img)
+    # sky gradient (pale blue -> near-white horizon)
+    for yy in range(0, 112):
+        t = yy / 112.0
+        d.line([(0, yy), (W2, yy)], fill=(
+            int(138 + 92 * t), int(196 + 44 * t), int(226 + 14 * t)))
+    # sea gradient (deep blue, lighter toward horizon)
+    for yy in range(112, H2):
+        t = (yy - 112) / (H2 - 112.0)
+        d.line([(0, yy), (W2, yy)], fill=(
+            int(16 + 16 * t), int(56 + 34 * t), int(104 + 46 * t)))
+    # faint clouds
+    cl = Image.new("RGBA", (W2, H2), (0, 0, 0, 0))
+    dc = ImageDraw.Draw(cl)
+    for (x, y, rx, ry) in ((60, 26, 70, 9), (380, 14, 90, 10),
+                           (470, 44, 60, 8), (210, 52, 55, 7)):
+        dc.ellipse([x - rx, y - ry, x + rx, y + ry],
+                   fill=(255, 255, 255, 55))
+    img = Image.alpha_composite(
+        img.convert("RGBA"), cl.filter(ImageFilter.GaussianBlur(6))
+    ).convert("RGB")
+    d = ImageDraw.Draw(img)
+
+    # ---- tanker: hull, deck fittings, superstructure, funnel ----
+    # hull (dark, raked bow right, red boot-top at the waterline)
+    d.polygon([(70, 150), (520, 150), (548, 162), (522, 190), (86, 190),
+               (70, 170)], fill=(24, 24, 30))
+    d.polygon([(70, 182), (524, 182), (522, 190), (86, 190), (70, 170)],
+              fill=(148, 48, 36))
+    # deck line + fittings (pipes, vents, containers along the deck)
+    d.rectangle([70, 146, 520, 150], fill=(90, 88, 84))
+    for (x0, w, h, col) in ((196, 26, 12, (70, 70, 74)),
+                            (232, 18, 9, (120, 118, 110)),
+                            (440, 30, 13, (70, 70, 74)),
+                            (478, 22, 10, (120, 118, 110))):
+        d.rectangle([x0, 146 - h, x0 + w, 146], fill=col)
+    # superstructure block (white, stern left) + windows
+    d.rectangle([96, 104, 162, 150], fill=(232, 232, 228))
+    d.rectangle([96, 104, 162, 110], fill=(200, 200, 196))
+    for wy in (116, 128, 140):
+        for wx in range(102, 158, 12):
+            d.rectangle([wx, wy, wx + 7, wy + 6], fill=(30, 50, 70))
+    # funnel (dark red, black top) just aft of the block
+    d.polygon([(166, 150), (166, 96), (188, 96), (188, 150)],
+              fill=(150, 42, 32))
+    d.rectangle([166, 96, 188, 104], fill=(20, 20, 22))
+    # bow name plate + anchor detail
+    d.rectangle([500, 158, 528, 166], fill=(200, 200, 196))
+
+    # ---- flames: three clusters along the mid-deck ----
+    fl = Image.new("RGBA", (W2, H2), (0, 0, 0, 0))
+    for (cx, w, h) in ((292, 34, 66), (330, 42, 84), (372, 36, 72),
+                       (410, 26, 52), (258, 22, 44)):
+        _flame(fl, cx, 152, w, h)
+    fl = fl.filter(ImageFilter.GaussianBlur(1.6))
+    img = Image.alpha_composite(img.convert("RGBA"), fl).convert("RGB")
+
+    # ---- smoke: thick dark column rising and drifting left ----
+    sm = Image.new("RGBA", (W2, H2), (0, 0, 0, 0))
+    ds = ImageDraw.Draw(sm)
+    # (x, y, rx, ry, grey, alpha) — a rising, left-drifting column
+    puffs = [(330, 84, 34, 26, 42, 225), (308, 62, 40, 28, 52, 220),
+             (282, 40, 44, 30, 38, 215), (252, 20, 40, 26, 55, 205),
+             (222, 6, 34, 20, 48, 190), (356, 78, 26, 20, 60, 210),
+             (378, 58, 30, 22, 44, 200), (398, 36, 26, 18, 58, 185),
+             (300, 96, 30, 20, 36, 225), (340, 100, 24, 16, 50, 215)]
+    for (x, y, rx, ry, g, a) in puffs:
+        ds.ellipse([x - rx, y - ry, x + rx, y + ry],
+                   fill=(g, g, g + 4, a))
+    sm = sm.filter(ImageFilter.GaussianBlur(9))
+    img = Image.alpha_composite(img.convert("RGBA"), sm).convert("RGB")
+    d = ImageDraw.Draw(img)
+
+    # ---- fire glow on the deck + reflection streaks on the water ----
+    gl = Image.new("RGBA", (W2, H2), (0, 0, 0, 0))
+    dg = ImageDraw.Draw(gl)
+    dg.ellipse([250, 138, 430, 158], fill=(255, 140, 40, 110))
+    for (x, w) in ((288, 10), (318, 14), (352, 12), (388, 9)):
+        dg.rectangle([x, 192, x + w, 222], fill=(255, 140, 40, 70))
+    img = Image.alpha_composite(
+        img.convert("RGBA"), gl.filter(ImageFilter.GaussianBlur(4))
+    ).convert("RGB")
+    d = ImageDraw.Draw(img)
+
+    # ---- small fireboat at right, spraying a water arc ----
+    d.polygon([(478, 186), (540, 186), (532, 196), (486, 196)],
+              fill=(220, 220, 216))
+    d.rectangle([498, 174, 524, 186], fill=(178, 0, 0))
+    d.rectangle([508, 168, 518, 174], fill=(240, 240, 236))
+    # water arc: white dots along a curve from the boat toward the fire
+    import math
+    for t in [i / 24.0 for i in range(25)]:
+        ax = 500 - 130 * t
+        ay = 172 - 52 * math.sin(t * math.pi * 0.85) - 18 * t
+        r = 2 + 3 * t
+        d.ellipse([ax - r, ay - r, ax + r, ay + r],
+                  fill=(235, 245, 250))
+    return img
+
+
+# Tight pre-crops for small photos (fractions of the source image):
+# crop to the subject band BEFORE cover() so the 104x57 thumb is the
+# subject, not sky/sea/background. Measured crop-band luminance gains
+# (7 Dec 2026): doha 96 -> 116, schumer 105 -> 108, f1 89 -> 116.
+TIGHT = {
+    "doha-day.jpg": (0.0, 0.30, 1.0, 0.58),
+    "schumer.jpg": (0.0, 0.0, 1.0, 0.50),
+    "f1-start.jpg": (0.0, 0.10, 1.0, 0.90),
+}
+
+# Brightness/contrast lift for small photos (brightness, contrast).
+# schumer keeps the official portrait (no brighter Commons portrait
+# exists — the rally photo makes him a tiny figure in a crowd), so it
+# gets the strongest lift instead.
+ENHANCE = {
+    "schumer.jpg": (1.25, 1.08),
+    "doha-day.jpg": (1.10, 1.05),
+    "f1-start.jpg": (1.05, 1.05),
+    "faisaliah.jpg": (1.15, 1.05),
+    "gazatents.jpg": (1.12, 1.05),
+    "azores.jpg": (1.05, 1.03),
+    "kyiv.jpg": (1.00, 1.00),
+    "mh370.jpg": (1.05, 1.03),
+    "shark.jpg": (1.08, 1.05),
+}
+
+
+def prep_small(im, fname):
+    """Tight-crop + brighten a small photo before cover()."""
+    if fname in TIGHT:
+        w, h = im.size
+        l, u, r, b = TIGHT[fname]
+        im = im.crop((int(w * l), int(h * u), int(w * r), int(h * b)))
+    if fname in ENHANCE:
+        br, co = ENHANCE[fname]
+        if br != 1.0:
+            im = ImageEnhance.Brightness(im).enhance(br)
+        if co != 1.0:
+            im = ImageEnhance.Contrast(im).enhance(co)
+    return im
+
+
 # ---------------------------------------------------------------- stories
 # Big scenes 1-4: num, photo, headline, body, why-it-matters, tag, source,
 # lat, lon, focus_y.
 BIG = [
-    (1, "tanker.jpg", "IRAN CLAIMS 5 TANKERS ABLAZE",
+    (1, "ILLUSTRATION", "IRAN CLAIMS 5 TANKERS ABLAZE",
      "IRGC Navy says five tankers exploded and caught fire east of the "
      "Strait of Hormuz on Saturday night, accusing them of illegal crude "
      "transfers. AP could not verify the claim; UKMTO reported three "
@@ -136,33 +323,33 @@ BIG = [
      "including two children; Hamas confirmed it.",
      "Tests the October ceasefire.",
      "CONFIRMED", "Reuters · AP", 31.5, 34.5, 0.45),
-    (4, "barrow.jpg", "BARROW LEADS GAMBIA COUNT",
-     "Adama Barrow leads with 49.9% at 10:00 GMT, 64% of results in, in "
-     "a vote decided by marbles. 1,146,474 registered; no official "
-     "result yet.",
-     "The count decides the presidency.",
-     "COUNTING", "Wikipedia · Reuters", 13.5, -16.6, 0.25),
+    (4, "barrow.jpg", "BARROW WINS THIRD TERM",
+     "Adama Barrow won a third term — the IEC declared him re-elected "
+     "later Sunday with ~39% of the vote. He led the morning count at "
+     "49.9% (10:00 GMT).",
+     "Barrow took power in 2017.",
+     "CONFIRMED", "Wikipedia · Reuters", 13.5, -16.6, 0.25),
 ]
 
 # Small scenes 5-13: num, photo, headline, tag, source, lat, lon, focus_y.
 SMALL = [
     (5, "azores.jpg", "FLOODS SWAMP SÃO MIGUEL", "CONFIRMED", "AJ",
      37.8, -25.5, 0.5),
-    (6, "doha.jpg", "DOHA MINISTERS URGE DIALOGUE", "OFFICIAL", "Saudi FM",
-     25.3, 51.5, 0.5),
+    (6, "doha-day.jpg", "DOHA MINISTERS URGE DIALOGUE", "OFFICIAL", "Saudi FM",
+     25.3, 51.5, 0.45),
     (7, "kyiv.jpg", "23 HURT AS STRIKES HIT UKRAINE", "CONFIRMED", "Ukr AF",
      50.5, 30.5, 0.5),
     (8, "faisaliah.jpg", "DRONE HITS FAISALIAH TOWER", "CONFIRMED", "Reuters",
      24.7, 46.7, 0.55),
     (9, "schumer.jpg", "SCHUMER TO RETIRE IN 2028", "CONFIRMED", "NYT",
-     40.7, -74.0, 0.2),
+     40.7, -74.0, 0.12),
     (10, "mh370.jpg", "MH370 SEARCH BACK AFTER 12 YEARS", "REPORTED",
      "Reuters", -35.0, 95.0, 0.5),
     (11, "gazatents.jpg", "GAZA STORMS FLOOD 103,630 TENTS", "REPORTED",
      "Gaza media", 31.4, 34.4, 0.5),
     (12, "shark.jpg", "SHARK KILLS SURFER, 22, IN NSW", "CONFIRMED", "AP",
      -36.2, 150.1, 0.5),
-    (13, "f1.jpg", "VERSTAPPEN WINS ABU DHABI FINALE", "CONFIRMED",
+    (13, "f1-start.jpg", "VERSTAPPEN WINS ABU DHABI FINALE", "CONFIRMED",
      "Autosport", 24.5, 54.6, 0.5),
 ]
 
@@ -184,8 +371,8 @@ ALSO = [
     (27, "MALAYSIA, QATAR EYE DEFENCE TIES", "REPORTED", "BER"),
     (28, "BARCELONA BEAT CELTA 4–1", "CONFIRMED", "RTR"),
     (29, "CHEPTEGEI WINS IN SHANGHAI", "CONFIRMED", "WA"),
-    (30, "DUNNE FIRST IRISH F2 CHAMPION", "CONFIRMED", "FIA"),
-    (31, "NIEMANN WINS AUSSIE OPEN PLAYOFF", "CONFIRMED", "RTR"),
+    (30, "ECUADOR LANDSLIDE KILLS 5 CHILDREN", "REPORTED", "AP"),
+    (31, "BOLSONARO SENTENCE MAY BE CUT", "REPORTED", "RTR"),
     (32, "M5.6 QUAKE STRIKES JAVA SEA", "OFFICIAL", "USGS"),
     (33, "M5.6 QUAKE HITS PNG WATERS", "OFFICIAL", "USGS"),
 ]
@@ -197,7 +384,7 @@ UTC_STRIP = ("UTC —  01:13 IRGC tanker claim  ·  06:03 Java quake M5.6  ·  "
 NUMBERS = [
     ("5", "TANKERS IN IRAN'S CLAIM"),
     ("27%", "BITCOIN DOWN IN A WEEK"),
-    ("1,700+", "KILLED IN GAZA SINCE TRUCE"),
+    ("27–27", "YASHAR TIES LIKUD"),
     ("103,630", "TENTS FLOODED IN GAZA"),
     ("49.9%", "BARROW AT 10:00 GMT"),
     ("1.5M", "TEEN ACCOUNTS BARRED"),
@@ -213,9 +400,10 @@ HOW_SURE = ("HOW SURE:  TODAY = scheduled Sunday  ·  OFFICIAL = the "
             "REPORTED = one outlet  ·  CLAIM = one side, unverified  ·  "
             "COUNTING = count in progress.")
 FOOTER = ("Every story above happened, was first reported, or is scheduled "
-          "on Sunday 6 December 2026 (any time zone). Times are UTC. All "
-          "photographs are real images from Wikimedia Commons; FILE PHOTO = "
-          "illustrative, not the day's scene.")
+          "on Sunday 6 December 2026 (any time zone). Times are UTC. Lead "
+          "scene is an illustration of the claimed incident; other "
+          "photographs are real images from Wikimedia Commons; FILE PHOTO "
+          "= illustrative, not the day's scene.")
 
 # Map: source worldmap.png is equirectangular, lat 90N..66S (span 156).
 MAP_LAT_TOP, MAP_LAT_SPAN = 90.0, 156.0
@@ -246,18 +434,18 @@ def main():
     d.rectangle([bx0, 8, bx1, 52], fill=RED)
     d.text(((bx0 + bx1) // 2, 12), "33 DATED STORIES",
            font=font(SANS_B, 16), fill=(255, 255, 255), anchor="ma")
-    d.text(((bx0 + bx1) // 2, 32), "5 CONTINENTS · ALL SOURCED",
+    d.text(((bx0 + bx1) // 2, 32), "6 CONTINENTS · ALL SOURCED",
            font=font(SANS_B, 10), fill=(255, 255, 255), anchor="ma")
     y = 64
 
     # ---- Subhead lead line ----
     d.text((16, y + 2),
            "IRAN CLAIMS 5 TANKERS ABLAZE IN HORMUZ  ·  EISENKOT'S MIDNIGHT "
-           "DEADLINE  ·  AZORES FLOODS  ·  GAMBIA COUNTS VOTES",
+           "DEADLINE  ·  AZORES FLOODS  ·  BARROW WINS IN GAMBIA",
            font=font(SANS_B, 13), fill=INK)
     subhead_w = d.textlength(
         "IRAN CLAIMS 5 TANKERS ABLAZE IN HORMUZ  ·  EISENKOT'S MIDNIGHT "
-        "DEADLINE  ·  AZORES FLOODS  ·  GAMBIA COUNTS VOTES",
+        "DEADLINE  ·  AZORES FLOODS  ·  BARROW WINS IN GAMBIA",
         font=font(SANS_B, 13))
     assert subhead_w <= 992, "subhead too wide"
     y += 16
@@ -284,11 +472,12 @@ def main():
     d.line([(16, y), (1008, y)], fill=RULE, width=1)
     y += 4
 
-    # ---- Lead big scene #1: Hormuz (photo left, text right) ----
+    # ---- Lead big scene #1: Hormuz (illustration left, text right) ----
     n, fname, head, body, wim, tagn, src, lat, lon, fy = BIG[0]
-    ph = Image.open(os.path.join(PHOTOS, fname)).convert("RGB")
-    img.paste(cover(ph, 300, 112, focus_y=fy), (16, y))
-    file_photo(d, 20, y + 112 - 20, size=9)
+    assert fname == "ILLUSTRATION", "lead must be the drawn illustration"
+    lead_img = make_lead_illustration()
+    img.paste(cover(lead_img, 300, 112, focus_y=fy), (16, y))
+    pic_label(d, 20, y + 112 - 20, "ILLUSTRATION", size=9)
     num_badge(d, 16 + 300 - 14, y + 14, n, r=11, size=12)
     tx = 332
     d.text((tx, y + 2), head, font=font(SANS_B, 22), fill=INK)
@@ -346,6 +535,7 @@ def main():
         x = 16 + col * (sw + gap)
         yy = y + row * srow
         ph = Image.open(os.path.join(PHOTOS, fname)).convert("RGB")
+        ph = prep_small(ph, fname)
         img.paste(cover(ph, 104, sh, focus_y=fy), (x, yy))
         file_photo(d, x + 3, yy + sh - 15, size=8)
         num_badge(d, x + 104 - 10, yy + 10, n, r=8, size=9)
