@@ -31,18 +31,25 @@ EXCLUDED even when they were still in the news on 6 Dec (see §4).
   UTC; Geneva Times 08:26 UTC; Xinhua 16:04 Beijing time). The strike
   itself was overnight 5–6 Dec; the ANNOUNCEMENT is the 6 Dec development,
   and the image frames it as "Israel says", not as an event dated 6 Dec.
+- Nuance (later update): later Reuters updates (residents / medics)
+  report six killed in total including two children; The Times still
+  reports four killed / nine injured. The image uses the earlier figure.
 
-### 1. Ukraine — 24 hurt as drones hit Ukraine
-- UNITED24 Media via Europe Says, 6 Dec: "Russian forces launched attacks
-  across several Ukrainian regions on December 6, injuring at least 24
-  people" — per Ukraine's State Emergency Service, 24 injured in
-  Zaporizhzhia including four children; strikes also hit Kropyvnytskyi
-  (commercial premises, fire) and Chernihiv (Pryluky business facility and
-  shopping centre); explosions in Lviv in the early morning.
+### 1. Ukraine — 23 hurt as strikes hit Ukraine
+- Zaporizhzhia regional authorities, 6 Dec (02:19): **23 injured,
+  including four children** (rising 19 → 22 → 23 overnight); UNN and
+  Particle agree ("at least 23"). An early SES figure of 24 via UNITED24
+  Media was preliminary and is NOT used.
+- The Zaporizhzhia injuries were caused by **guided aerial bombs** hitting
+  a residential building overnight on 5 Dec (UA4.News, Particle, Ground
+  News) — NOT by drones. The image headline therefore says "STRIKES", not
+  "DRONES".
 - Ukraine's Air Force: Russia launched 127 drones overnight on 6 Dec,
   including 54 jet-powered Shaheds; air defences shot down or suppressed
-  117, including 43 jet-powered Shaheds (as of 7:30 a.m.).
-- The image uses ONLY the Zaporizhzhia figure (24, incl. 4 children) and
+  117, including 43 jet-powered Shaheds (as of 7:30 a.m.). These drone
+  figures (127 fired, 117 downed) are a separate overnight attack and ARE
+  used in the image.
+- The image uses ONLY the Zaporizhzhia figure (23, incl. 4 children) and
   the drone figures (127 fired, 117 downed). A separate Particle report of
   2 killed / 17 wounded in Kyiv overnight is NOT used, to avoid mixing two
   tallies.
@@ -57,9 +64,12 @@ EXCLUDED even when they were still in the news on 6 Dec (see §4).
   official result on Sunday.
 - The image says "49.9% with 64% of results in" — the partial count as of
   Sunday morning, NOT a final result. The image does NOT claim Barrow won.
-- WARNING — rival title claimed "Gambia 55.6%": that figure could NOT be
-  verified in any source found (partial counts show 38–50% at every
-  reporting stage) and is NOT used anywhere in this entry.
+- CORRECTION — rival title claimed "Gambia 55.6%": 55–56% WAS reported at
+  an early count stage (first 21 of 53 constituencies, Substack analysis,
+  6 Dec) — it is a real partial-count figure, not a fabrication. The
+  fuller count (64.15% reporting, Wikipedia 10:00 GMT) puts Barrow at
+  49.9% — the figure the image uses. The earlier claim that "no source"
+  supports 55.6% was wrong and is withdrawn.
 
 ### 3. Azores — floods swamp São Miguel
 - Al Jazeera, 6 Dec: "Flash floods have left at least five people injured
@@ -87,11 +97,16 @@ EXCLUDED even when they were still in the news on 6 Dec (see §4).
   minister, met on the Doha Forum sidelines and stressed the need for
   dialogue to address regional tensions. A separate R4 meeting (Saudi
   Arabia, Pakistan, Egypt, Turkey) focused on de-escalation.
-- The forum adopted the Doha Declaration on the Protection of Mediation in
-  Armed Conflicts; the Amir presented the 2026 Doha Forum Award to UN
-  Secretary-General António Guterres (Qatar Standard, 6 Dec 10:10 AST).
+- The Doha Declaration on the Protection of Mediation in Armed Conflicts
+  was adopted at the Group of Friends of Mediation meeting on **Friday
+  4 Dec** (QNA; Okay News; welcomed by the GCC on 5 Dec; 72 countries +
+  4 organisations) — NOT a 6 Dec development. The image therefore does
+  NOT claim the pact was adopted today; its card detail reads "forum
+  closes today" (the forum ends Sunday).
+- The Amir presented the 2026 Doha Forum Award to UN Secretary-General
+  António Guterres (Qatar Standard, 6 Dec 10:10 AST).
 - The image says "Foreign ministers of 5 states meet at the Doha Forum;
-  mediation pact adopted" — the 5 states are Iran, Saudi Arabia, Turkey,
+  forum closes today" — the 5 states are Iran, Saudi Arabia, Turkey,
   Pakistan and Egypt (Qatar's PM hosted).
 
 ### 5. Israel — Eisenkot faces midnight deadline
@@ -121,28 +136,57 @@ EXCLUDED even when they were still in the news on 6 Dec (see §4).
   The image claims only that the finale is TODAY and that Hadjar starts
   on pole — no result is claimed.
 
-### 7. Markets — bank slashes Bitcoin target
-- Observer live blog, "December 6 in review": "Standard Chartered cuts
-  Bitcoin targets as quantum and AI fears grow — Standard Chartered has
-  cut its end-2026 Bitcoin target to $60,000 from $100,000, citing rising
-  perceived risks from quantum computing and AI."
-- The image uses only the target cut ($100,000 → $60,000). No Bitcoin
-  price level is stated: sources disagree on the 6 Dec level (Ainvest
-  market data ~$44,000; other feeds ~$53,000 on Friday), so no price is
-  printed.
+### 7. Markets — Bitcoin down 27% in a week
+- REMOVED from the image: the Standard Chartered target cut. The bank's
+  note was published **Friday 4 Dec** (Geoff Kendrick; end-2026 target
+  $60,000, down from $100,000; 2027 $100,000, down from $200,000; 2030
+  $250,000, down from $500,000; reasons: AI + quantum) — first reported
+  4 Dec in every time zone, so it is NOT a 6 Dec story by this entry's
+  own date standard (see §4).
+- REPLACEMENT (Sunday price action, verified 6 Dec): FinanceFeeds
+  (CoinGecko data, updated 6 Dec): BTC **$43,728 at 06:43 UTC Sunday,
+  down ~1.9% in 24 hours and 26.6% in seven days**; CoinLab, 6 Dec:
+  Saturday's low **$40,833, the lowest since January 2024**; Finnhub
+  (live data 6 Dec 10:58 UTC): BTC/USDT 44,933.4, daily low 40,832.87
+  (5 Dec), 5 Dec close 43,078.71.
+- The image headline rounds 26.6% to "DOWN 27% IN A WEEK"; the detail
+  gives the exact low: "Saturday's $40,833 low, weakest since Jan 2024."
 
-### 8. Diplomacy — West urges Russia to set talk date
-- Observer live blog, 6 Dec: "Europe and Ukraine urge Russia to set a
-  date for peace talks — The EU, NATO, Ukraine and five European powers
-  have urged Russia to set a date for peace talks."
-- U.S.-mediated trilateral talks in Abu Dhabi ended without a breakthrough
-  (NexusEuropa, 6 Dec 09:00 UTC); Russia maintains territorial demands.
+### 8. Diplomacy — Iran warns US war may spiral
+- REMOVED from the image: the joint statement urging Russia to set a talk
+  date. It was issued **Friday evening 4 Dec** (EU, E5, NATO and Ukraine;
+  Moscow Times / geoxaxis) — first reported 4 Dec, so it is NOT a 6 Dec
+  story by this entry's own date standard (see §4). The 6 Dec live blogs
+  only recapped it.
+- REPLACEMENT (verified, reported 6 Dec): Foreign Minister Abbas
+  Araghchi's warning at the Doha Forum — AP via BytesEU (6 Dec, filed
+  early UTC): Iran said war with the US remains volatile; Araghchi: *"it
+  is a fact that at any moment things can go out of control"*; leaders in
+  Doha voiced concern on Saturday at the lack of a US–Iran war exit
+  strategy. (Speech given Saturday at the forum; AP wire published
+  Sunday UTC — the same date profile as the Doha card and the
+  Malaysia–Qatar brief.)
+- The image headline: "IRAN WARNS US WAR MAY SPIRAL"; detail: "Araghchi
+  warns war could spiral 'at any moment'."
 
-### 9. Kremlin — Europe role "pointless"
-- The Independent live blog, 6 Dec 07:30: "Kremlin calls European role in
-  Ukraine peace talks 'pointless'" — spokesman Dmitry Peskov questioned
-  whether European countries should take part in future negotiations,
-  saying multilateral talks could be "completely pointless".
+### 9. Kremlin — CIA chief: Putin won't talk till spring
+- REMOVED from the image: Peskov's "pointless" remark. He spoke on
+  **Saturday 5 Dec** (TASS, Moscow, 5 Dec; Moscow Times, 5 Dec) about the
+  alleged fake Burnham–Macron transcript; the Independent's 6 Dec 07:30
+  live blog only recapped it. First reported 5 Dec, so it is NOT a 6 Dec
+  story by this entry's own date standard (see §4).
+- REPLACEMENT (verified, reported 6 Dec): CIA Director John Ratcliffe at
+  the Reagan National Defense Forum — Reuters (article 2026-12-06,
+  updated ~03:20 UTC; TBS, 6 Dec): *"Russian President Vladimir Putin is
+  unlikely to consider a diplomatic end to the Ukraine war until at least
+  next spring"*; *"Putin has essentially promised that this is the winter
+  that the Ukrainians ... will fall, and if that doesn't happen, I think
+  even he will be in a position to have to consider some of the diplomatic
+  options that he won't right now."* (Interview given Saturday in
+  California = Sunday WIB; Reuters report published 6 Dec UTC — the same
+  date profile as the Barcelona brief.)
+- The image headline: "CIA CHIEF: PUTIN WON'T TALK TILL SPRING";
+  detail: "Ratcliffe: no Ukraine deal likely before spring."
 
 ### 10. Ukraine — drones hit Russian factory
 - Reuters, Moscow, 6 Dec: "Ukrainian drones struck a factory in Russia's
@@ -151,18 +195,42 @@ EXCLUDED even when they were still in the news on 6 Dec (see §4).
   injured; strike on the village of Redkino.
 - The Kyiv Independent (via the live blog): the Redkino Experimental Plant
   produces components for cruise-missile fuel (Kh-55 and Kh-101).
+- Identification note: Governor Korolyov did NOT name which facility was
+  hit (Reuters); the identification as a missile-fuel plant comes from
+  Ukrainian sources (SSU / Kyiv Independent / Astra). The image follows
+  Reuters for the strike itself and Ukrainian sources for the plant's
+  identity.
 
 ### 11. Sport — Barcelona beat Celta 4–1
 - Observer live blog, 6 Dec: "Barcelona beat Celta de Vigo 4-1 at Camp Nou
   to move nine points clear of Real Madrid, who have a game in hand.
   Raphinha scored twice, reaching 100 goals for the club."
+- TIMEZONE BASIS (stated honestly — the weakest date claim in the
+  entry): the match ended ~22:00 UTC Saturday = 05:00 WIB Sunday 6 Dec;
+  Raphinha's 100th club goal came ~21:30 UTC = ~04:30 WIB 6 Dec; Asian
+  media (TBS Dhaka) published it Sunday morning. Under the "any time
+  zone" rule the story qualifies — the same precedent as v4 (a Friday ET
+  event counted as Saturday's news).
 
 ### 12. Ukraine — Kyiv claims gains in Operation Kyt
-- Particle News, 6 Dec: "Kyiv released results of Operation Kyt, saying
-  its ten-month offensive reclaimed roughly 800–875 square kilometres and
-  37 settlements using submarine bridges, mass drones and ground robots."
-- The image says "about 800 sq km and 37 settlements" and attributes it
-  ("Army says") — it is Kyiv's claim, not an independently verified fact.
+- The operation's results were announced **Friday 4 Dec** by Maj-Gen Oleh
+  Apostol (ISW assessment, 4 Dec; US News Pulse: "said on Friday,
+  December 4, 2026"); Zelenskyy had already reported 37 settlements on
+  2 Dec. Particle News on 6 Dec only recapped it — the 4 Dec announcement
+  is NOT a 6 Dec story on its own.
+- 6 DEC HOOK (why the story stays): President Zelenskyy **repeated the
+  figures in his Armed Forces Day speech on 6 Dec** (president.gov.ua):
+  *"Operation 'Kyt' (Whale) by our Airborne Assault Forces... It resulted
+  in 875 kilometers of our Ukrainian land being liberated... Thirty-seven
+  settlements..."* A presidential speech on 6 Dec headlining Kyt is a
+  6 Dec development.
+- FIGURE: the official figure is **875 sq km** liberated (+300 sq km
+  cleared), 37 settlements (17 Donetsk, 14 Dnipropetrovsk, 6
+  Zaporizhzhia). Particle's "800–875" range took the low end; the image
+  uses 875. DeepState cautions the official list includes some settlements
+  that were never occupied — the claim stays attributed ("Kyiv claims" /
+  "Zelenskyy cites"), not a verified fact.
+- The image says "Zelenskyy cites 875 sq km and 37 settlements retaken."
 
 ### 13. Gaza — toll since truce tops 1,700
 - Reuters, 6 Dec (Hamas-chief article): "More than 1,700 Palestinians
@@ -205,16 +273,19 @@ the flood; the Doha photo shows the Forum venue in 2013.
 |---|---|---|
 | 5th commander since Oct 2023 | Lead subhead | Reuters / Al Jazeera, 6 Dec |
 | 3 others killed | Lead subhead | Times / Al Jazeera, 6 Dec |
-| 24 hurt, 4 children | Kyiv card | SES via UNITED24, 6 Dec |
+| 23 hurt, 4 children | Kyiv card | Zaporizhzhia regional authorities, 6 Dec |
 | 127 drones fired, 117 downed | Kyiv card | Ukrainian Air Force, 6 Dec |
 | 49.9%, 64% of results in | Gambia card | Wikipedia (10:00 GMT count), 6 Dec |
 | 1,146,474 registered | Gambia card | Wikipedia / IEC, 6 Dec |
 | 5 hurt | Azores card | Al Jazeera, 6 Dec |
 | 5 states | Doha card | Saudi FM statement, 6 Dec |
+| forum closes today | Doha card | Doha Forum ends Sunday, 6 Dec |
+| "at any moment" (Araghchi) | Iran brief | AP via BytesEU, 6 Dec |
+| "no deal likely before spring" (Ratcliffe) | CIA brief | Reuters, 6 Dec |
 | 6 MPs, 53–48, 61 needed | Eisenkot brief | Reuters / Al Jazeera, 6 Dec |
 | 1:23.956, 58 laps, 5 p.m. | F1 brief | Wikipedia / F1, 6 Dec |
-| $60,000 (from $100,000) | Bitcoin brief | Observer live, 6 Dec |
-| 800 sq km, 37 settlements | Kyt brief | Particle (Kyiv claim), 6 Dec |
+| 27% (26.6%) in a week; low $40,833 | Bitcoin brief | FinanceFeeds/CoinGecko + Finnhub, 6 Dec |
+| 875 sq km, 37 settlements | Kyt brief | Zelenskyy, Armed Forces Day speech, 6 Dec |
 | 1,700 | Gaza toll brief | Reuters, 6 Dec |
 | 4–1, 100 goals | Barcelona brief | Observer live, 6 Dec |
 
@@ -234,20 +305,43 @@ No number appears twice with different values anywhere in the image.
   claim, unverified by any independent source — not given a slot.
 - F-16 down near Hormuz: the crash was Friday 4 Dec; the 6 Dec coverage
   adds nothing new beyond what v4 (5 Dec) already led with.
-- Gambia "55.6%": appears in a rival entry's title; no source found
-  supports it. Rejected (see §1 no. 2).
+- Gambia "55.6%": appears in a rival entry's title; it IS a real early
+  partial-count figure (21 of 53 constituencies, Substack analysis,
+  6 Dec) — NOT used in the image because the fuller count (64.15%)
+  puts Barrow at 49.9%. The earlier "no source found" claim is
+  withdrawn (see §1 no. 2).
 - Bitcoin price level on 6 Dec: sources disagree (~$44,000 vs ~$53,000).
   Omitted; only the Standard Chartered target cut is used.
 
 ## 5. Sources consulted (6 Dec 2026, ~10:50–11:10 UTC)
 
-Reuters (Hamas chief; Eisenkot; Redkino; Gaza toll), Xinhua (Hamas chief),
-Al Jazeera (Hamas chief; Azores floods; Eisenkot explainer), The Times
-(Hamas chief), Geneva Times, LaPresse, Wikipedia (2026 Gambian presidential
-election; 2026 Abu Dhabi Grand Prix), The Lonestar Post / The Alkamba Times
-(Gambia count), QNC News / Qatar Standard / Doha Forum (Doha Forum),
-TalkFuse (Saudi FM statement), UNITED24 Media (Ukraine strikes), Particle
-News (Kyiv strikes; Operation Kyt), Observer live blog (Bitcoin target;
-Barcelona; peace-talk date), The Independent live blog (Kremlin; MI6),
-Life News Agency / Bernama (Malaysia–Qatar), F1 timetable / NY Post
-(Abu Dhabi GP).
+Reuters (Hamas chief; Eisenkot; Redkino; Gaza toll; Ratcliffe), Xinhua
+(Hamas chief), Al Jazeera (Hamas chief; Azores floods; Eisenkot explainer),
+The Times (Hamas chief), Geneva Times, LaPresse, Wikipedia (2026 Gambian
+presidential election; 2026 Abu Dhabi Grand Prix), The Lonestar Post /
+The Alkamba Times (Gambia count), QNC News / Qatar Standard / Doha Forum
+(Doha Forum), TalkFuse (Saudi FM statement), UNITED24 Media (Ukraine
+strikes), Particle News (Kyiv strikes; Operation Kyt), Observer live blog
+(Barcelona; peace-talk date — the 4 Dec statement, removed from the
+image), The Independent live blog (Kremlin 5 Dec recap — removed from the
+image; MI6), Life News Agency / Bernama (Malaysia–Qatar), F1 timetable /
+NY Post (Abu Dhabi GP), AP via BytesEU (Araghchi warning, 6 Dec),
+FinanceFeeds / CoinGecko + Finnhub (Bitcoin Sunday price, 6 Dec),
+president.gov.ua (Zelenskyy Armed Forces Day speech, 6 Dec), ISW (Kyt
+results, 4 Dec), QNA / Okay News (Doha Declaration adopted 4 Dec),
+Substack alphajor (Gambia 55–56% early count), UA4.News (Zaporizhzhia 23,
+guided bombs).
+
+## 6. Independent verification (6 Dec 2026, ~11:30 UTC)
+
+- Verdict: 9 CORRECT, 3 CORRECTED (Ukraine 23 + strikes attribution;
+  Doha pact clause; Kyt 875 + Zelenskyy attribution), 3 REPLACED
+  (Bitcoin, West → Araghchi, Kremlin → Ratcliffe — all misdated 4–5 Dec).
+  0 stories wrong without a replacement.
+- Photos 5/5 PASS (real Commons photos, licences confirmed).
+- 300 px test, determinism and render: performed by the coordinator after
+  the revisions (see submission-status.md); entry.png SHA updated in
+  README.md after the final render.
+- Execution note: the verifier could not run render.py / git
+  (execution-risk check); all revisions above were applied by the
+  coordinator after the user's explicit confirmation (18:17 WIB).

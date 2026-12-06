@@ -102,8 +102,8 @@ def main():
 
     # ---- Four photo cards ----
     cards = [
-        ("kyiv.jpg", "24 HURT AS DRONES HIT UKRAINE",
-         "Russian strikes wound 24, incl. 4 children, in "
+        ("kyiv.jpg", "23 HURT AS STRIKES HIT UKRAINE",
+         "Russian strikes wound 23, incl. 4 children, in "
          "Zaporizhzhia; 127 drones fired, 117 downed.", 0.5),
         ("barrow.jpg", "BARROW LEADS GAMBIA COUNT",
          "49.9% with 64% of results in; 1,146,474 registered "
@@ -113,7 +113,7 @@ def main():
          "sweeps cars away on the Azores island.", 0.5),
         ("doha.jpg", "DOHA MINISTERS URGE DIALOGUE",
          "Foreign ministers of 5 states meet at the Doha "
-         "Forum; mediation pact adopted.", 0.5),
+         "Forum; forum closes today.", 0.5),
     ]
     cw, gap = 240, 16
     x0 = 16
@@ -140,18 +140,18 @@ def main():
          "6 MPs defect to Yashar; blocs hold 53–48, 61 needed."),
         ("F1 SEASON FINALE TODAY IN ABU DHABI",
          "Hadjar on maiden pole, 1:23.956; 58 laps from 5 p.m. local."),
-        ("BANK SLASHES BITCOIN TARGET",
-         "Standard Chartered cuts its end-2026 target to $60,000."),
-        ("WEST URGES RUSSIA TO SET TALK DATE",
-         "EU, NATO and Ukraine press Moscow to name a date."),
-        ("KREMLIN: EUROPE ROLE “POINTLESS”",
-         "Peskov dismisses a European role in future talks."),
+        ("BITCOIN DOWN 27% IN A WEEK",
+         "Saturday's $40,833 low, weakest since Jan 2024."),
+        ("IRAN WARNS US WAR MAY SPIRAL",
+         "Araghchi warns war could spiral 'at any moment'."),
+        ("CIA CHIEF: PUTIN WON'T TALK TILL SPRING",
+         "Ratcliffe: no Ukraine deal likely before spring."),
         ("UKRAINIAN DRONES HIT RUSSIAN FACTORY",
          "Fire at the Redkino missile-fuel plant in Tver; no injuries."),
         ("BARCELONA BEAT CELTA 4–1",
          "Raphinha scores twice to reach 100 goals for the club."),
         ("KYIV CLAIMS GAINS IN OPERATION KYT",
-         "Army says it retook about 800 sq km and 37 settlements."),
+         "Zelenskyy cites 875 sq km and 37 settlements retaken."),
         ("GAZA TOLL SINCE TRUCE TOPS 1,700",
          "Gazan health officials count the dead since October 2025."),
         ("MALAYSIA, QATAR WEIGH DEFENCE TIES",
